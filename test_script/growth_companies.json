@@ -1,0 +1,2110 @@
+{
+  "generated_at": "2026-04-15T17:33:36.868351",
+  "params": {
+    "days": 7,
+    "min_score": 3
+  },
+  "total": 95,
+  "companies": [
+    {
+      "sec_code": "300190",
+      "sec_name": "维尔利",
+      "score": 7,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        },
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于部分董事、高级管理人员增持公司股份计划实施完毕暨增持结果的公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088703.PDF"
+        },
+        {
+          "signal": "高管增持",
+          "title": "关于部分董事、高级管理人员增持公司股份计划实施完毕暨增持结果的公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225088703.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300639",
+      "sec_name": "凯普生物",
+      "score": 7,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        },
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于实际控制人之一、董事、总经理增持股份计划实施时间过半的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097169.PDF"
+        },
+        {
+          "signal": "高管增持",
+          "title": "关于实际控制人之一、董事、总经理增持股份计划实施时间过半的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097169.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603160",
+      "sec_name": "汇顶科技",
+      "score": 7,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        },
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于控股股东、实际控制人、部分董事、高级管理人员增持公司股份计划的结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225085122.PDF"
+        },
+        {
+          "signal": "高管增持",
+          "title": "关于控股股东、实际控制人、部分董事、高级管理人员增持公司股份计划的结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225085122.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000061",
+      "sec_name": "农 产 品",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102854.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000657",
+      "sec_name": "中钨高新",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "中钨高新材料股份有限公司2026年一季度业绩预增的公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089350.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000682",
+      "sec_name": "东方电子",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097250.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000933",
+      "sec_name": "神火股份",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "河南神火煤电股份有限公司2026年第一季度业绩预增公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082256.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000975",
+      "sec_name": "山金国际",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082535.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000987",
+      "sec_name": "越秀资本",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225092238.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002297",
+      "sec_name": "博云新材",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225093153.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002376",
+      "sec_name": "新北洋",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097291.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002437",
+      "sec_name": "誉衡药业",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年一季度业绩预增公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101408.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002527",
+      "sec_name": "新时达",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        },
+        {
+          "signal": "新产品",
+          "weight": 2,
+          "desc": "产品线扩张"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于上海新时达电气股份有限公司2023年股票期权激励计划第三个行权期注销部分股票期权的法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101843.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "董事会薪酬与考核委员会关于2023年股票期权激励计划相关事项的核查意见",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101842.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "关于2023年股票期权激励计划第三个行权期行权条件未成就及注销部分股票期权的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101841.PDF"
+        },
+        {
+          "signal": "新产品",
+          "title": "关于使用部分闲置自有资金购买理财产品的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101826.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "301563",
+      "sec_name": "云汉芯城",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225081848.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600111",
+      "sec_name": "北方稀土",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "北方稀土2026年第一季度业绩预增公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097387.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600596",
+      "sec_name": "新安股份",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "新安股份2026年一季度业绩预增公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100496.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600655",
+      "sec_name": "豫园股份",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "上海豫园旅游商城（集团）股份有限公司2026年第一季度业绩预增公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225091717.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600685",
+      "sec_name": "中船防务",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "中船防务2026年第一季度业绩预增公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097384.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601069",
+      "sec_name": "西部黄金",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "西部黄金股份有限公司2026年第一季度业绩预增公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082573.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601600",
+      "sec_name": "中国铝业",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "中国铝业2026年第一季度业绩预增公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225084950.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601677",
+      "sec_name": "明泰铝业",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "明泰铝业2026年第一季度业绩预增公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225083795.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603444",
+      "sec_name": "吉比特",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "厦门吉比特网络技术股份有限公司2026年第一季度业绩预增公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100457.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603929",
+      "sec_name": "亚翔集成",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "关于2026年一季度业绩预增公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097779.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603966",
+      "sec_name": "法兰泰克",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225081399.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "605117",
+      "sec_name": "德业股份",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089136.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688255",
+      "sec_name": "凯尔达",
+      "score": 5,
+      "signals": [
+        {
+          "signal": "业绩预增",
+          "weight": 5,
+          "desc": "一季报/中报/年报预期大幅增长"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "业绩预增",
+          "title": "2026年第一季度业绩预增的自愿性披露公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100318.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000995",
+      "sec_name": "皇台酒业",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于控股股东增持公司股份触及1%整数倍暨增持计划实施完成的公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225086596.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "001205",
+      "sec_name": "盛航股份",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "重大合同",
+          "weight": 4,
+          "desc": "签署大额订单，收入有保障"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "重大合同",
+          "title": "关于签订日常经营重大合同的进展公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102104.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "003816",
+      "sec_name": "中国广核",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于控股股东增持公司H股股份计划实施期限届满暨增持结果的公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225084429.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300499",
+      "sec_name": "高澜股份",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "重大合同",
+          "weight": 4,
+          "desc": "签署大额订单，收入有保障"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "重大合同",
+          "title": "关于签订日常经营重大合同的进展公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097987.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300513",
+      "sec_name": "恒实科技",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于控股股东增持股份计划进展的公告",
+          "date": "2026-04-13",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-13/1225097168.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "301085",
+      "sec_name": "亚康股份",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "重大合同",
+          "weight": 4,
+          "desc": "签署大额订单，收入有保障"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "重大合同",
+          "title": "签署重大合同的法律意见",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225105398.PDF"
+        },
+        {
+          "signal": "重大合同",
+          "title": "关于下属公司签订日常经营重大合同的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225105397.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600487",
+      "sec_name": "亨通光电",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "亨通光电关于控股股东增持计划实施完毕暨增持股份结果公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225086882.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600508",
+      "sec_name": "上海能源",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "上海能源关于控股股东增持公司股份计划的实施结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225083855.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600547",
+      "sec_name": "山东黄金",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "山东黄金矿业股份有限公司关于控股股东及其一致行动人增持公司股份计划实施完毕及增持结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225084437.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600583",
+      "sec_name": "海油工程",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "海油工程关于控股股东增持计划延期的公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082093.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600784",
+      "sec_name": "鲁银投资",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "鲁银投资关于控股股东增持公司股份计划实施完毕暨增持结果公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225098173.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600798",
+      "sec_name": "宁波海运",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "宁波海运股份有限公司关于控股股东的一致行动人股份增持计划实施完毕暨增持结果的公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087739.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600929",
+      "sec_name": "雪天盐业",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "关于控股股东增持公司股份计划完成的公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225094954.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600959",
+      "sec_name": "江苏有线",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "江苏有线关于控股股东增持股份计划实施进展的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097711.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601098",
+      "sec_name": "中南传媒",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "重大合同",
+          "weight": 4,
+          "desc": "签署大额订单，收入有保障"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "重大合同",
+          "title": "中南传媒重大合同管理办法",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225086536.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601117",
+      "sec_name": "中国化学",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "中国化学关于控股股东增持公司股份计划实施完毕暨增持结果的公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225093790.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601168",
+      "sec_name": "西部矿业",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "西部矿业关于控股股东之一致行动人以专项贷款和自有资金增持公司股份计划的公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082221.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601588",
+      "sec_name": "北辰实业",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "北辰实业关于控股股东增持计划期间过半的进展公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225098037.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601818",
+      "sec_name": "光大银行",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "中国光大银行股份有限公司关于控股股东增持股份计划实施完毕暨增持结果的公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225083943.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601838",
+      "sec_name": "成都银行",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "成都银行股份有限公司关于实际控制人控制的股东增持计划实施完毕暨增持股份结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225086149.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601898",
+      "sec_name": "中煤能源",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "中国中煤能源股份有限公司关于控股股东增持公司股份计划的实施结果公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225084681.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603128",
+      "sec_name": "华贸物流",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "港中旅华贸国际物流股份有限公司关于控股股东一致行动人增持股份计划实施完毕暨增持结果公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225086952.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688333",
+      "sec_name": "铂力特",
+      "score": 4,
+      "signals": [
+        {
+          "signal": "控股股东增持",
+          "weight": 4,
+          "desc": "大股东用真金白银表态"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "控股股东增持",
+          "title": "西安铂力特增材技术股份有限公司关于回购股份集中竞价减持股份计划公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225095101.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000729",
+      "sec_name": "燕京啤酒",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于提请股东会授权董事会审议股份回购事项的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102591.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000739",
+      "sec_name": "普洛药业",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于公司2026年股票期权激励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225099169.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000795",
+      "sec_name": "英洛华",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于注销部分回购股份减少注册资本暨通知债权人的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101516.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "000886",
+      "sec_name": "海南高速",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于关联方中标控股子公司环保沥青材料基地项目设计、施工总承包(EPC)暨关联交易的公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087710.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "001309",
+      "sec_name": "德明利",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于2025年股票期权激励计划部分股票期权注销完成的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101820.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002061",
+      "sec_name": "浙江交科",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于拟中标项目的提示性公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097482.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002103",
+      "sec_name": "广博<em>股份</em>",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于首次减持回购股份的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100800.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002131",
+      "sec_name": "利欧<em>股份</em>",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于回购股份减持结果暨股份变动公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102358.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002180",
+      "sec_name": "纳思达",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "北京市金杜（广州）律师事务所关于纳思达股份有限公司2024年股票期权激励计划第二个行权期行权条件未成就及注销部分股票期权之法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104612.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "关于注销2024年股票期权激励计划部分股票期权的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104610.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002185",
+      "sec_name": "华天科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于注销部分2023年股票期权激励计划首次授予股票期权的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097468.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "北京市竞天公诚律师事务所上海分所关于天水华天科技股份有限公司2023年股票期权激励计划首次授予部分第二个行权期行权条件成就及注销部分股票期权之法律意见书",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097467.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "董事会薪酬与考核委员会关于2023年股票期权激励计划相关事项的核查意见",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097466.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "关于2023年股票期权激励计划首次授予第二个行权期行权条件成就的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097465.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002245",
+      "sec_name": "蔚蓝锂芯",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于江苏蔚蓝锂芯集团股份有限公司2024年股票期权激励计划注销部分股票期权的法律意见书",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225099286.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002278",
+      "sec_name": "神开<em>股份</em>",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于回购股份注销完成暨股份变动的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100691.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002307",
+      "sec_name": "北新路桥",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "工程中标公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082746.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002311",
+      "sec_name": "海大集团",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于公司股份回购实施完成暨股份变动的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100859.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002511",
+      "sec_name": "中顺洁柔",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "深圳市他山企业管理咨询有限公司关于中顺洁柔纸业股份有限公司2022年股票期权与限制性股票激励计划注销剩余股票期权及回购注销剩余限制性股票事项的独立财务顾问报告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101499.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "北京国枫律师事务所关于中顺洁柔纸业股份有限公司2022年股票期权与限制性股票激励计划第三个行权期及解除限售期之行权条件及解除限售条件未成就和股票期权注销与限制性股票回购注销的法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101498.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002609",
+      "sec_name": "捷顺科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于项目中标情况的自愿性信息披露公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082950.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002671",
+      "sec_name": "龙泉股份",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于项目中标结果的自愿性信息披露公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225087813.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002775",
+      "sec_name": "文科股份",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于公司收到中标通知书暨关联交易的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101400.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002925",
+      "sec_name": "盈趣科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "福建至理律师事务所关于厦门盈趣科技股份有限公司注销2025年股票期权激励计划部分股票期权事项的法律意见书",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225095898.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "002990",
+      "sec_name": "盛视科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "国浩律师（深圳）事务所关于盛视科技股份有限公司2024年限制性股票激励计划首次授予部分第一个解除限售期解除限售条件成就、回购注销部分限制性股票相关事项之法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102613.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300209",
+      "sec_name": "行云科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "关于中标项目签订协议的进展公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102856.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300236",
+      "sec_name": "上海新阳",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于新成长（二期）股权激励计划第三个归属期归属结果暨股份上市公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097400.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300454",
+      "sec_name": "深信服",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "深信服科技股份有限公司关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225101219.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "深信服科技股份有限公司关于首次回购公司股份的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225101218.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "300541",
+      "sec_name": "先进数通",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "回购股份方案公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104269.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "301197",
+      "sec_name": "工大科雅",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "河北工大科雅科技集团股份有限公司关于收到中标通知书的公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225085550.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "301589",
+      "sec_name": "诺瓦星云",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于第五期回购公司股份的首次回购公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225105795.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600021",
+      "sec_name": "上海电力",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "上海电力关于首期股票期权激励计划预留授予第二个行权期行权条件成就的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225098832.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "浙江阳光时代律师事务所关于上海电力股份有限公司上海电力股份有限公司首期股票期权激励计划注销部分股票期权以及预留授予部分第二个行权期行权条件成就相关事项的法律意见书",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225098797.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "上海电力股份有限公司关于注销首期股票期权激励计划部分股票期权的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225098779.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600248",
+      "sec_name": "陕建股份",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "陕西建工集团股份有限公司重大项目中标公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225091978.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600305",
+      "sec_name": "恒顺醋业",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "江苏恒顺醋业股份有限公司关于关于回购注销2024年员工持股计划部分股份的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103112.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "江苏恒顺醋业股份有限公司关于调整2024年限制性股票激励计划回购价格的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103111.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "江苏世纪同仁律师事务所关于江苏恒顺醋业股份有限公司回购注销2024年限制性股票激励计划部分限制性股票及调整回购价格的法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103105.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "江苏恒顺醋业股份有限公司关于回购注销2024年限制性股票激励计划部分限制性股票的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103078.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "江苏世纪同仁律师事务所关于江苏恒顺醋业股份有限公司回购注销2024年员工持股计划部分股份相关事项的法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103063.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "江苏恒顺醋业股份有限公司关于回购注销部分股份和限制性股票减少注册资本暨通知债权人的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103061.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600502",
+      "sec_name": "安徽建工",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "安徽建工关于项目中标的公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225092028.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600590",
+      "sec_name": "泰豪科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "2026年股票期权激励计划（草案）摘要公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103573.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "2026年股票期权激励计划实施考核管理办法",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103572.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "北京天驰君泰律师事务所上海分所关于泰豪科技股份有限公司2026年股票期权激励计划（草案）之法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103564.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "东方财富证券股份有限公司关于泰豪科技股份有限公司2026年股票期权激励计划（草案）之独立财务顾问报告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103558.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "董事会薪酬与考核委员会关于公司2026年股票期权激励计划相关事项的核查意见",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103556.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "2026年股票期权激励计划激励对象名单",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103520.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "2026年股票期权激励计划（草案）",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103517.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "600810",
+      "sec_name": "神马<em>股份</em>",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "神马股份关于回购股份注销调整可转债转股价格暨转股停复牌的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103440.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601222",
+      "sec_name": "林洋能源",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "江苏林洋能源股份有限公司关于实施回购股份注销暨股份变动的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102413.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601226",
+      "sec_name": "华电科工",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "华电科工：关于收到福建可门储运煤炭储备项目PC总承包标段中标通知书的公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225093356.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "601899",
+      "sec_name": "紫金矿业",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "紫金矿业集团股份有限公司关于回购股份实施结果暨股份变动的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225102175.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603350",
+      "sec_name": "安乃达",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于2024年限制性股票与股票期权激励计划首次授予部分限制性股票第一个解除限售期解除限售暨股票上市公告的更正公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097148.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "603893",
+      "sec_name": "瑞芯微",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于2025年股票期权激励计划第一个行权期采用自主行权模式的提示性公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103798.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "北京国枫律师事务所关于瑞芯微电子股份有限公司2025年第一期股权激励计划之第一个行权期行权条件成就的法律意见书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103785.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "关于2025年股票期权激励计划第一个行权期行权条件成就的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225103779.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "605136",
+      "sec_name": "丽人丽妆",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "高管增持",
+          "title": "关于董事增持公司股份公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225083990.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "605228",
+      "sec_name": "神通科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股权激励",
+          "weight": 3,
+          "desc": "管理层利益绑定，看好长期发展"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股权激励",
+          "title": "关于调整2023年限制性股票与股票期权激励计划限制性股票回购价格、股票期权行权价格及回购注销部分限制性股票的公告",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097683.PDF"
+        },
+        {
+          "signal": "股权激励",
+          "title": "国浩律师（杭州）事务所关于神通科技集团股份有限公司调整2023年限制性股票与股票期权激励计划限制性股票回购价格、股票期权行权价格及回购注销部分限制性股票之法律意见书",
+          "date": "2026-04-14",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-14/1225097680.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688011",
+      "sec_name": "新光光电",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "高管增持",
+          "title": "哈尔滨新光光电科技股份有限公司关于公司实际控制人、董事增持股份结果的公告",
+          "date": "2026-04-11",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-11/1225091976.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688137",
+      "sec_name": "近岸蛋白",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "关于股份回购进展暨申请注销部分回购股份的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104116.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688232",
+      "sec_name": "新点软件",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "新点软件关于以集中竞价交易方式回购股份的回购报告书",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100932.PDF"
+        },
+        {
+          "signal": "股份回购",
+          "title": "新点软件关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225100921.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688297",
+      "sec_name": "中无人机",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "高管增持",
+          "title": "中无人机关于董事增持股份结果的公告",
+          "date": "2026-04-08",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-08/1225082393.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688350",
+      "sec_name": "富淼科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "高管增持",
+          "weight": 3,
+          "desc": "核心管理层增持"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "高管增持",
+          "title": "江苏富淼科技股份有限公司关于董事长兼总经理增持公司股份的公告",
+          "date": "2026-04-09",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225083851.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "688758",
+      "sec_name": "赛分科技",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "股份回购",
+          "weight": 3,
+          "desc": "公司认为股价被低估"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "股份回购",
+          "title": "苏州赛分科技股份有限公司关于以集中竞价交易方式首次回购公司股份的公告",
+          "date": "2026-04-15",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101205.PDF"
+        }
+      ]
+    },
+    {
+      "sec_code": "920592",
+      "sec_name": "华信永道",
+      "score": 3,
+      "signals": [
+        {
+          "signal": "中标",
+          "weight": 3,
+          "desc": "新订单落地"
+        }
+      ],
+      "announcements": [
+        {
+          "signal": "中标",
+          "title": "重大项目中标公告",
+          "date": "2026-04-10",
+          "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225092116.PDF"
+        }
+      ]
+    }
+  ]
+}

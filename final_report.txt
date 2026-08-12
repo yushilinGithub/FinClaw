@@ -1,0 +1,85 @@
+================================================================================
+LIMIT-UP PROBABILITY REPORT (DEEP-DIVE ANALYSIS)
+================================================================================
+
+TOP 5 'MUST BUY' CANDIDATES
+------------------------------
+#1. 002611 东方精工 - Score: 55/100
+   Base Signals: 重大资产
+   Detailed Justification:
+     - Major contract value >= 10亿 (1030.09亿)
+     - Hidden gems/Breakthroughs: 唯一
+     - Major M&A/Restructuring: 重大资产重组
+
+#2. 603023 威帝股份 - Score: 35/100
+   Base Signals: 重大资产
+   Detailed Justification:
+     - Major contract value >= 10亿 (12.0亿)
+     - Major M&A/Restructuring: 重大资产重组, 控制权变更
+
+#3. 000988 华工科技 - Score: 30/100
+   Base Signals: 业绩预告
+   Detailed Justification:
+     - High-margin growth: 高端化
+     - Loss-to-profit turnaround confirmed
+
+#4. 300857 协创数据 - Score: 30/100
+   Base Signals: 业绩预告
+   Detailed Justification:
+     - High-margin growth: 高附加值
+     - Loss-to-profit turnaround confirmed
+
+#5. 600111 北方稀土 - Score: 25/100
+   Base Signals: 业绩预增, 业绩快报
+   Detailed Justification:
+     - High-margin growth: 高端化
+
+================================================================================
+FULL RANKING OF ALL 44 CANDIDATES
+================================================================================
+Rank  | Code     | Name       | Score | Key Driver
+--------------------------------------------------------------------------------
+1     | 002611   | 东方精工       | 55    | Major contract value >= 10亿 (1030.09亿)
+2     | 603023   | 威帝股份       | 35    | Major contract value >= 10亿 (12.0亿)
+3     | 000988   | 华工科技       | 30    | High-margin growth: 高端化
+4     | 300857   | 协创数据       | 30    | High-margin growth: 高附加值
+5     | 600111   | 北方稀土       | 25    | High-margin growth: 高端化
+6     | 605166   | 聚合顺        | 25    | High-margin growth: 高附加值
+7     | 600745   | 闻泰科技       | 25    | Major M&A/Restructuring: 重大资产重组
+8     | 002150   | 正泰电源       | 25    | Major M&A/Restructuring: 重大资产重组
+9     | 001696   | 宗申动力       | 25    | Major M&A/Restructuring: 重大资产重组
+10    | 001267   | 汇绿生态       | 25    | Major M&A/Restructuring: 重大资产重组, 发行股份购买资产
+11    | 300960   | 通业科技       | 25    | Major M&A/Restructuring: 重大资产重组
+12    | 002376   | 新北洋        | 20    | Quality contracts: 战略大客户
+13    | 603032   | 德新科技       | 15    | Loss-to-profit turnaround confirmed
+14    | 002463   | 沪电股份       | 15    | Loss-to-profit turnaround confirmed
+15    | 002176   | 江特电机       | 15    | Major M&A/Restructuring: 重大资产重组
+16    | 002831   | 裕同科技       | 15    | Major M&A/Restructuring: 重大资产重组
+17    | 603929   | 亚翔集成       | 10    | Standard announcement, no exceptional NLP ...
+18    | 002061   | 浙江交科       | 10    | Standard announcement, no exceptional NLP ...
+19    | 000682   | 东方电子       | 5     | Major contract value >= 10亿 (140.16亿)
+20    | 000531   | 穗恒运Ａ       | 5     | Positive recurring profit: 扣非净利润 YoY +22.48%
+21    | 600685   | 中船防务       | 0     | Warning: Gains likely driven by non-recurr...
+22    | 001217   | 华尔泰        | 0     | Standard announcement, no exceptional NLP ...
+23    | 000792   | 盐湖股份       | 0     | Standard announcement, no exceptional NLP ...
+24    | 600596   | 新安股份       | 0     | High-margin growth: 高附加值
+25    | 301449   | 天溯计量       | 0     | Standard announcement, no exceptional NLP ...
+26    | 301219   | 腾远钴业       | 0     | Standard announcement, no exceptional NLP ...
+27    | 688111   | 金山办公       | 0     | Quality contracts: 头部客户
+28    | 002046   | 国机精工       | 0     | Warning: Gains likely driven by non-recurr...
+29    | 600880   | 博瑞传播       | 0     | Standard announcement, no exceptional NLP ...
+30    | 002552   | 宝鼎科技       | 0     | Standard announcement, no exceptional NLP ...
+31    | 000960   | 锡业股份       | 0     | Standard announcement, no exceptional NLP ...
+32    | 002838   | 道恩股份       | 0     | Standard announcement, no exceptional NLP ...
+33    | 300902   | 国安达        | 0     | Warning: Gains likely driven by non-recurr...
+34    | 300446   | 航天智造       | 0     | Standard announcement, no exceptional NLP ...
+35    | 300620   | 光库科技       | 0     | Standard announcement, no exceptional NLP ...
+36    | 600959   | 江苏有线       | 0     | Standard announcement, no exceptional NLP ...
+37    | 300639   | 凯普生物       | 0     | Standard announcement, no exceptional NLP ...
+38    | 300513   | 恒实科技       | 0     | Standard announcement, no exceptional NLP ...
+39    | 600051   | 宁波联合       | 0     | Standard announcement, no exceptional NLP ...
+40    | 688278   | 特宝生物       | 0     | Standard announcement, no exceptional NLP ...
+41    | 688320   | 禾川科技       | 0     | Standard announcement, no exceptional NLP ...
+42    | 601021   | 春秋航空       | 0     | Standard announcement, no exceptional NLP ...
+43    | 603882   | 金域医学       | 0     | Standard announcement, no exceptional NLP ...
+44    | 688767   | 博拓生物       | 0     | Standard announcement, no exceptional NLP ...

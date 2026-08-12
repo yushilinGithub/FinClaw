@@ -1,0 +1,67 @@
+# ── FinClaw Backend ────────────────────────────────────────────────────────────
+# Bun + Debian base (apt available, good for native modules & system Chromium)
+FROM oven/bun:1-debian AS base
+
+WORKDIR /app
+
+# ── System dependencies ────────────────────────────────────────────────────────
+# python3/make/g++  → build better-sqlite3 native binding
+# chromium          → replaces Playwright's downloaded browser (no Google CDN needed)
+# fonts-noto-cjk   → CJK font support for browser rendering
+# ca-certificates  → TLS certs for HTTPS API calls
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      python3 make g++ \
+      chromium \
+      fonts-noto-cjk \
+      ca-certificates \
+      poppler-utils \
+    && rm -rf /var/lib/apt/lists/*
+
+# ── China-friendly npm mirror ──────────────────────────────────────────────────
+# npmmirror (Taobao) mirrors the full npm registry and is fast from mainland China
+RUN echo 'registry = "https://registry.npmmirror.com"' > /root/.npmrc \
+ && bun config set registry https://registry.npmmirror.com
+
+# ── Install dependencies ───────────────────────────────────────────────────────
+COPY package.json bun.lock* ./
+
+# Strip the postinstall script BEFORE running `bun install`.
+# The postinstall runs `playwright install chromium` which downloads from
+# storage.googleapis.com — blocked in China. We use the system Chromium
+# installed via apt above, so we don't need Playwright's bundled browser.
+RUN python3 -c "
+import json, sys
+with open('package.json') as f:
+    pkg = json.load(f)
+pkg.get('scripts', {}).pop('postinstall', None)
+with open('package.json', 'w') as f:
+    json.dump(pkg, f, indent=2)
+"
+
+# Install all dependencies (better-sqlite3 compiles its native binding here)
+RUN bun install
+
+# Restore the original package.json (node_modules already installed, won't re-run)
+COPY package.json ./
+
+# ── Copy source ────────────────────────────────────────────────────────────────
+COPY src/ ./src/
+COPY tsconfig.json ./
+
+# ── Runtime configuration ──────────────────────────────────────────────────────
+# Tell Playwright to use the system Chromium (installed via apt, no download needed)
+ENV PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/usr/bin/chromium
+# Run headless in a container (no display server available)
+ENV BROWSER_HEADLESS=true
+
+# Data directory — mount a persistent volume here in production
+# e.g.  -v /srv/finclaw-data:/data
+RUN mkdir -p /data/.finclaw
+ENV FINCLAW_DATA_DIR=/data/.finclaw
+
+EXPOSE 3001
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD bun -e "fetch('http://localhost:3001/health').then(r=>r.ok?process.exit(0):process.exit(1)).catch(()=>process.exit(1))"
+
+CMD ["bun", "run", "src/server.ts"]

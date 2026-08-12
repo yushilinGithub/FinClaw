@@ -1,0 +1,83 @@
+version: '3.9'
+
+services:
+
+  # ── Backend API (Bun + LangChain agent) ──────────────────────────────────────
+  # 优先使用预构建镜像（本地构建后推送/传输到服务器，避免服务器上下载 bun）：
+  #   BACKEND_IMAGE=finclaw-backend:latest docker compose up -d
+  # 若未设置 BACKEND_IMAGE，则在服务器上本地构建（需要网络）
+  backend:
+    image: ${BACKEND_IMAGE:-}
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: finclaw-backend
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      # ── LLM providers — fill in the ones you use ──
+      # Google API is blocked in China; use DeepSeek / Moonshot / OpenAI / Anthropic / xAI
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_API_BASE: ${DEEPSEEK_API_BASE:-}          # leave blank for official DeepSeek cloud
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      XAI_API_KEY: ${XAI_API_KEY:-}
+      MOONSHOT_API_KEY: ${MOONSHOT_API_KEY:-}            # Kimi — China-accessible
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-}              # e.g. http://host.docker.internal:11434
+
+      # ── Financial data ──
+      FINANCIAL_DATASETS_API_KEY: ${FINANCIAL_DATASETS_API_KEY:-}
+
+      # ── Web search (choose one or more) ──
+      EXASEARCH_API_KEY: ${EXASEARCH_API_KEY:-}
+      PERPLEXITY_API_KEY: ${PERPLEXITY_API_KEY:-}
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+
+      # ── X / Twitter ──
+      X_BEARER_TOKEN: ${X_BEARER_TOKEN:-}
+
+      # ── LangSmith tracing (optional) ──
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_PROJECT: ${LANGSMITH_PROJECT:-finclaw}
+
+      # ── Server config ──
+      FINCLAW_PORT: 3001
+      BROWSER_HEADLESS: "true"
+      PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH: /usr/bin/chromium
+    volumes:
+      # Persist agent memory, scratchpad, WhatsApp credentials across restarts
+      - finclaw-data:/data
+    networks:
+      - finclaw-net
+
+  # ── Frontend (Next.js) ────────────────────────────────────────────────────────
+  # 同上，优先使用预构建镜像：
+  #   FRONTEND_IMAGE=finclaw-frontend:latest docker compose up -d
+  frontend:
+    image: ${FRONTEND_IMAGE:-}
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: finclaw-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Points the Next.js API proxy at the backend container
+      FINCLAW_API_URL: http://backend:3001
+      NODE_ENV: production
+    depends_on:
+      - backend
+    networks:
+      - finclaw-net
+
+volumes:
+  finclaw-data:
+    driver: local
+
+networks:
+  finclaw-net:
+    driver: bridge

@@ -1,0 +1,280 @@
+2026-04-27 19:59:57,837 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-27 20:00:00,915 [ERROR] XtQuant connect failed
+2026-04-27 20:00:00,935 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-27 20:00:00,935 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-27 20:17:17,839 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-27 20:17:17,933 [INFO] XtQuant connected — account: 62159998
+2026-04-27 20:17:17,980 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-27 20:17:17,981 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:25:33,001 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 09:25:33,075 [INFO] XtQuant connected — account: 62159998
+2026-04-28 09:25:33,097 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 09:25:33,098 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:29:15,898 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 09:29:16,012 [INFO] XtQuant connected — account: 62159998
+2026-04-28 09:29:16,038 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 09:29:16,039 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:31:20,189 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 09:31:20,341 [INFO] XtQuant connected — account: 62159998
+2026-04-28 09:31:20,382 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 09:31:20,383 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:34:35,733 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 09:34:35,805 [INFO] XtQuant connected — account: 62159998
+2026-04-28 09:34:35,820 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 09:34:35,820 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:50:39,245 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 09:50:39,315 [INFO] XtQuant connected — account: 62159998
+2026-04-28 09:50:39,331 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 09:50:39,331 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 09:56:19,616 [INFO] 127.0.0.1 - - [28/Apr/2026 09:56:19] "GET /reconcile HTTP/1.1" 200 -
+2026-04-28 09:56:19,623 [INFO] 127.0.0.1 - - [28/Apr/2026 09:56:19] "GET /account HTTP/1.1" 200 -
+2026-04-28 09:56:19,623 [INFO] 127.0.0.1 - - [28/Apr/2026 09:56:19] "GET /positions HTTP/1.1" 200 -
+2026-04-28 10:02:43,449 [INFO] 127.0.0.1 - - [28/Apr/2026 10:02:43] "GET /reconcile HTTP/1.1" 200 -
+2026-04-28 10:02:43,459 [INFO] 127.0.0.1 - - [28/Apr/2026 10:02:43] "GET /account HTTP/1.1" 200 -
+2026-04-28 10:02:43,459 [INFO] 127.0.0.1 - - [28/Apr/2026 10:02:43] "GET /positions HTTP/1.1" 200 -
+2026-04-28 10:04:09,643 [INFO] [limits] Daily open snapshot recorded: ¥50000
+2026-04-28 10:04:09,646 [WARNING] [limits] Order rejected — 600362: order_too_large: ¥648417 exceeds max single order ¥15000
+2026-04-28 10:04:09,647 [WARNING] [limits] Order rejected — 600372: order_too_large: ¥665263 exceeds max single order ¥15000
+2026-04-28 10:04:09,648 [WARNING] [limits] Order rejected — 600489: order_too_large: ¥652032 exceeds max single order ¥15000
+2026-04-28 10:04:09,649 [WARNING] [limits] Order rejected — 601021: order_too_large: ¥699300 exceeds max single order ¥15000
+2026-04-28 10:04:09,650 [WARNING] [limits] Order rejected — 601336: order_too_large: ¥621819 exceeds max single order ¥15000
+2026-04-28 10:04:09,650 [WARNING] [limits] Order rejected — 601689: order_too_large: ¥668740 exceeds max single order ¥15000
+2026-04-28 10:04:09,651 [WARNING] [limits] Order rejected — 605499: order_too_large: ¥572460 exceeds max single order ¥15000
+2026-04-28 10:04:09,651 [WARNING] [limits] Order rejected — 000301: order_too_large: ¥793638 exceeds max single order ¥15000
+2026-04-28 10:04:09,652 [WARNING] [limits] Order rejected — 000630: order_too_large: ¥684108 exceeds max single order ¥15000
+2026-04-28 10:04:09,653 [INFO] 127.0.0.1 - - [28/Apr/2026 10:04:09] "POST /orders HTTP/1.1" 200 -
+2026-04-28 10:05:16,428 [ERROR] Exception on /orders [POST]
+Traceback (most recent call last):
+  File "D:\Miniconda3\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Miniconda3\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Miniconda3\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\Miniconda3\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\workspace\FinClaw\xtquant_bridge\bridge.py", line 451, in place_orders
+    from xtquant.xttype import xtconstant
+ImportError: cannot import name 'xtconstant' from 'xtquant.xttype' (D:\Miniconda3\Lib\site-packages\xtquant\xttype.py)
+2026-04-28 10:05:16,441 [INFO] 127.0.0.1 - - [28/Apr/2026 10:05:16] "[35m[1mPOST /orders HTTP/1.1[0m" 500 -
+2026-04-28 13:37:55,257 [INFO] Fill: 600362 ×300 @ ¥44.23
+2026-04-28 13:37:56,266 [INFO] Fill: 600362 ×300 @ ¥44.23
+2026-04-28 13:37:57,399 [INFO] Fill: 600362 ×300 @ ¥44.23
+2026-04-28 13:37:58,358 [INFO] Fill: 600362 ×300 @ ¥44.23
+2026-04-28 13:37:59,337 [INFO] Fill: 600362 ×1700 @ ¥44.23
+2026-04-28 13:38:00,458 [INFO] Fill: 600362 ×1700 @ ¥44.23
+2026-04-28 13:38:01,551 [INFO] Fill: 600362 ×1700 @ ¥44.23
+2026-04-28 13:38:02,505 [INFO] Fill: 600362 ×1700 @ ¥44.23
+2026-04-28 13:38:03,525 [INFO] Fill: 600362 ×1700 @ ¥44.23
+2026-04-28 13:38:04,567 [INFO] Fill: 600362 ×100 @ ¥44.24
+2026-04-28 13:38:04,593 [INFO] Fill: 600362 ×4600 @ ¥44.23
+2026-04-28 13:38:05,543 [INFO] Fill: 600362 ×100 @ ¥44.24
+2026-04-28 13:38:05,587 [INFO] Fill: 600362 ×200 @ ¥44.23
+2026-04-28 13:44:33,732 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 13:44:33,813 [INFO] XtQuant connected — account: 62159998
+2026-04-28 13:44:33,836 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 13:44:33,836 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 13:50:52,785 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 13:50:52,864 [INFO] XtQuant connected — account: 62159998
+2026-04-28 13:50:52,883 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 13:50:52,884 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 13:51:28,038 [INFO] 127.0.0.1 - - [28/Apr/2026 13:51:28] "GET /reconcile HTTP/1.1" 200 -
+2026-04-28 13:51:28,044 [INFO] 127.0.0.1 - - [28/Apr/2026 13:51:28] "GET /positions HTTP/1.1" 200 -
+2026-04-28 13:51:28,045 [INFO] 127.0.0.1 - - [28/Apr/2026 13:51:28] "GET /account HTTP/1.1" 200 -
+2026-04-28 16:15:28,984 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 16:15:29,052 [INFO] XtQuant connected — account: 62159998
+2026-04-28 16:15:29,068 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 16:15:29,069 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 18:50:17,375 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 18:50:17,471 [INFO] XtQuant connected — account: 62159998
+2026-04-28 18:50:17,494 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 18:50:17,494 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 18:56:41,495 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 18:56:41,566 [INFO] XtQuant connected — account: 62159998
+2026-04-28 18:56:41,580 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 18:56:41,580 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 19:17:05,963 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 19:17:06,033 [INFO] XtQuant connected — account: 62159998
+2026-04-28 19:17:06,049 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 19:17:06,049 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 19:29:37,972 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 19:29:38,049 [INFO] XtQuant connected — account: 62159998
+2026-04-28 19:29:38,065 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 19:29:38,066 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-28 19:40:30,312 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-28 19:40:30,388 [INFO] XtQuant connected — account: 62159998
+2026-04-28 19:40:30,402 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-28 19:40:30,402 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-30 15:21:49,727 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-04-30 15:21:49,847 [INFO] XtQuant connected — account: 62159998
+2026-04-30 15:21:49,869 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-04-30 15:21:49,870 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-30 15:24:19,169 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:19] "GET /status HTTP/1.1" 200 -
+2026-04-30 15:24:19,183 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:19] "GET /reconcile HTTP/1.1" 200 -
+2026-04-30 15:24:19,199 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:19] "GET /account HTTP/1.1" 200 -
+2026-04-30 15:24:19,200 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:19] "GET /positions HTTP/1.1" 200 -
+2026-04-30 15:24:36,421 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:36] "GET /reconcile HTTP/1.1" 200 -
+2026-04-30 15:24:36,466 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:36] "GET /positions HTTP/1.1" 200 -
+2026-04-30 15:24:36,466 [INFO] 127.0.0.1 - - [30/Apr/2026 15:24:36] "GET /account HTTP/1.1" 200 -
+2026-05-01 09:43:17,026 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 09:43:17,210 [INFO] XtQuant connected — account: 62159998
+2026-05-01 09:43:17,240 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 09:43:17,240 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 09:54:35,199 [INFO] 127.0.0.1 - - [01/May/2026 09:54:35] "GET /status HTTP/1.1" 200 -
+2026-05-01 09:54:35,201 [INFO] 127.0.0.1 - - [01/May/2026 09:54:35] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 09:54:57,294 [INFO] 127.0.0.1 - - [01/May/2026 09:54:57] "GET /status HTTP/1.1" 200 -
+2026-05-01 09:54:57,296 [INFO] 127.0.0.1 - - [01/May/2026 09:54:57] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 12:28:09,760 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 12:28:09,838 [INFO] XtQuant connected — account: 62159998
+2026-05-01 12:28:09,859 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 12:28:09,859 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 13:36:32,917 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 13:36:33,040 [INFO] XtQuant connected — account: 62159998
+2026-05-01 13:36:33,058 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 13:36:33,058 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 13:37:30,191 [INFO] 127.0.0.1 - - [01/May/2026 13:37:30] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 13:37:40,353 [INFO] 127.0.0.1 - - [01/May/2026 13:37:40] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 13:37:40,445 [INFO] 127.0.0.1 - - [01/May/2026 13:37:40] "GET /account HTTP/1.1" 200 -
+2026-05-01 13:37:40,499 [INFO] 127.0.0.1 - - [01/May/2026 13:37:40] "GET /positions HTTP/1.1" 200 -
+2026-05-01 13:49:10,192 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 13:49:10,278 [INFO] XtQuant connected — account: 62159998
+2026-05-01 13:49:10,298 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 13:49:10,299 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 13:49:49,145 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 13:49:49,209 [INFO] XtQuant connected — account: 62159998
+2026-05-01 13:49:49,222 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 13:49:49,222 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 13:50:15,293 [INFO] 127.0.0.1 - - [01/May/2026 13:50:15] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 13:56:40,318 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-01 13:56:40,387 [INFO] XtQuant connected — account: 62159998
+2026-05-01 13:56:40,403 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-01 13:56:40,404 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-01 14:14:53,454 [INFO] 127.0.0.1 - - [01/May/2026 14:14:53] "GET /reconcile HTTP/1.1" 200 -
+2026-05-01 14:15:12,159 [INFO] 127.0.0.1 - - [01/May/2026 14:15:12] "GET /account HTTP/1.1" 200 -
+2026-05-01 14:15:12,220 [INFO] 127.0.0.1 - - [01/May/2026 14:15:12] "GET /positions HTTP/1.1" 200 -
+2026-05-06 11:07:33,280 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:07:33,357 [INFO] XtQuant connected — account: 62159998
+2026-05-06 11:07:33,374 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:07:33,374 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:09:01,045 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:09:01,111 [INFO] XtQuant connected — account: 62159998
+2026-05-06 11:09:01,128 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:09:01,128 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:17:23,821 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:17:26,899 [ERROR] XtQuant connect failed
+2026-05-06 11:17:26,915 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:17:26,915 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:21:13,343 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:21:16,413 [ERROR] XtQuant connect failed
+2026-05-06 11:21:16,436 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:21:16,437 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:25:11,808 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:25:14,965 [ERROR] XtQuant connect failed
+2026-05-06 11:25:14,988 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:25:14,988 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:40:19,168 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 11:40:22,243 [ERROR] XtQuant connect failed
+2026-05-06 11:40:22,259 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 11:40:22,259 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 11:40:44,722 [INFO] 127.0.0.1 - - [06/May/2026 11:40:44] "[35m[1mGET /reconcile HTTP/1.1[0m" 503 -
+2026-05-06 12:29:47,026 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 12:29:50,110 [ERROR] XtQuant connect failed
+2026-05-06 12:29:50,129 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 12:29:50,129 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 12:36:58,746 [INFO] 127.0.0.1 - - [06/May/2026 12:36:58] "[35m[1mGET /reconcile HTTP/1.1[0m" 503 -
+2026-05-06 13:42:16,049 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 13:42:16,241 [INFO] XtQuant connected — account: 62159998
+2026-05-06 13:42:16,272 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 13:42:16,272 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 13:43:02,014 [INFO] 127.0.0.1 - - [06/May/2026 13:43:02] "[33mGET /health HTTP/1.1[0m" 404 -
+2026-05-06 13:43:02,059 [INFO] 127.0.0.1 - - [06/May/2026 13:43:02] "GET /positions HTTP/1.1" 200 -
+2026-05-06 13:43:37,280 [INFO] 127.0.0.1 - - [06/May/2026 13:43:37] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 13:43:52,921 [INFO] 127.0.0.1 - - [06/May/2026 13:43:52] "GET /positions HTTP/1.1" 200 -
+2026-05-06 13:44:45,447 [INFO] 127.0.0.1 - - [06/May/2026 13:44:45] "GET /account HTTP/1.1" 200 -
+2026-05-06 14:36:49,984 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 14:36:50,049 [INFO] XtQuant connected — account: 62159998
+2026-05-06 14:36:50,063 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 14:36:50,064 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 14:37:55,679 [INFO] 127.0.0.1 - - [06/May/2026 14:37:55] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 14:38:14,807 [INFO] 127.0.0.1 - - [06/May/2026 14:38:14] "GET /positions HTTP/1.1" 200 -
+2026-05-06 14:38:43,615 [INFO] 127.0.0.1 - - [06/May/2026 14:38:43] "GET /account HTTP/1.1" 200 -
+2026-05-06 15:05:46,399 [INFO] 127.0.0.1 - - [06/May/2026 15:05:46] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 15:06:11,085 [INFO] 127.0.0.1 - - [06/May/2026 15:06:11] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 15:06:11,095 [INFO] 127.0.0.1 - - [06/May/2026 15:06:11] "GET /positions HTTP/1.1" 200 -
+2026-05-06 15:06:11,096 [INFO] 127.0.0.1 - - [06/May/2026 15:06:11] "GET /account HTTP/1.1" 200 -
+2026-05-06 15:13:45,399 [INFO] 127.0.0.1 - - [06/May/2026 15:13:45] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 15:13:45,408 [INFO] 127.0.0.1 - - [06/May/2026 15:13:45] "GET /positions HTTP/1.1" 200 -
+2026-05-06 15:13:45,409 [INFO] 127.0.0.1 - - [06/May/2026 15:13:45] "GET /account HTTP/1.1" 200 -
+2026-05-06 15:32:20,996 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 15:32:21,090 [INFO] XtQuant connected — account: 62159998
+2026-05-06 15:32:21,107 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 15:32:21,108 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 15:34:58,432 [INFO] 127.0.0.1 - - [06/May/2026 15:34:58] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 16:03:06,590 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 16:03:06,663 [INFO] XtQuant connected — account: 62159998
+2026-05-06 16:03:06,682 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 16:03:06,682 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 16:07:52,418 [INFO] 127.0.0.1 - - [06/May/2026 16:07:52] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 16:08:05,754 [INFO] 127.0.0.1 - - [06/May/2026 16:08:05] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 16:08:05,949 [INFO] 127.0.0.1 - - [06/May/2026 16:08:05] "GET /account HTTP/1.1" 200 -
+2026-05-06 16:08:05,967 [INFO] 127.0.0.1 - - [06/May/2026 16:08:05] "GET /positions HTTP/1.1" 200 -
+2026-05-06 16:51:09,770 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 16:51:09,841 [INFO] XtQuant connected — account: 62159998
+2026-05-06 16:51:09,860 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 16:51:09,861 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 16:51:42,608 [INFO] 127.0.0.1 - - [06/May/2026 16:51:42] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 16:51:57,627 [INFO] 127.0.0.1 - - [06/May/2026 16:51:57] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 16:51:57,634 [INFO] 127.0.0.1 - - [06/May/2026 16:51:57] "GET /account HTTP/1.1" 200 -
+2026-05-06 16:51:57,644 [INFO] 127.0.0.1 - - [06/May/2026 16:51:57] "GET /positions HTTP/1.1" 200 -
+2026-05-06 17:14:56,520 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 17:14:56,605 [INFO] XtQuant connected — account: 62159998
+2026-05-06 17:14:56,623 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 17:14:56,624 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-06 17:16:03,249 [INFO] 127.0.0.1 - - [06/May/2026 17:16:03] "GET /reconcile HTTP/1.1" 200 -
+2026-05-06 18:36:19,533 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-06 18:36:19,733 [INFO] XtQuant connected — account: 62159998
+2026-05-06 18:36:19,766 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-06 18:36:19,767 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-07 15:05:19,573 [INFO] 127.0.0.1 - - [07/May/2026 15:05:19] "GET /reconcile HTTP/1.1" 200 -
+2026-05-08 09:26:12,215 [INFO] XtQuant Bridge starting on :7777 | mock=False
+2026-05-08 09:26:12,311 [INFO] XtQuant connected — account: 62159998
+2026-05-08 09:26:12,332 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:7777
+2026-05-08 09:26:12,332 [INFO] [33mPress CTRL+C to quit[0m

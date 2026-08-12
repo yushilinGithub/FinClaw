@@ -1,0 +1,40 @@
+# Dependencies (reinstalled inside Docker)
+node_modules/
+bun.lockb
+
+# Frontend (has its own Dockerfile)
+frontend/
+
+# Environment / secrets — NEVER bake into the image
+.env
+.env.*
+.env.local
+
+# Runtime data — mounted as a volume instead
+.finclaw/
+.dexter/
+finclaw.log
+logs/
+
+# Dev / editor artifacts
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+.github/
+
+# Build output
+dist/
+coverage.json
+
+# Docs (not needed at runtime)
+*.md
+AGENTS.md
+SOUL.md
+scripts/

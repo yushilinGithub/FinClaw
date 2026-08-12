@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0d0d0d;
+  --surface: #1a1a1a;
+  --border: #303030;
+  --primary: #258bff;
+  --primary-light: #a5cfff;
+  --muted: #a6a6a6;
+  --text: #e0e0e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Markdown rendering */
+.prose-finclaw {
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.prose-finclaw h1,
+.prose-finclaw h2,
+.prose-finclaw h3,
+.prose-finclaw h4 {
+  color: var(--primary);
+  font-weight: 700;
+  margin: 1em 0 0.4em;
+}
+.prose-finclaw h1 { font-size: 1.4em; }
+.prose-finclaw h2 { font-size: 1.2em; }
+.prose-finclaw h3 { font-size: 1.05em; }
+.prose-finclaw p { margin: 0.6em 0; }
+.prose-finclaw ul,
+.prose-finclaw ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+.prose-finclaw li { margin: 0.2em 0; }
+.prose-finclaw code {
+  background: #1e1e1e;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 0.1em 0.4em;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.9em;
+  color: var(--primary-light);
+}
+.prose-finclaw pre {
+  background: #111;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1em;
+  overflow-x: auto;
+  margin: 0.8em 0;
+}
+.prose-finclaw pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--primary-light);
+}
+.prose-finclaw blockquote {
+  border-left: 3px solid var(--primary);
+  margin: 0.8em 0;
+  padding: 0.2em 1em;
+  color: var(--muted);
+}
+.prose-finclaw a {
+  color: var(--primary-light);
+  text-decoration: underline;
+}
+.prose-finclaw a:hover {
+  color: var(--primary);
+}
+.prose-finclaw strong { color: #fff; font-weight: 600; }
+.prose-finclaw .table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0.8em 0;
+}
+.prose-finclaw table {
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+.prose-finclaw th,
+.prose-finclaw td {
+  border: 1px solid var(--border);
+  padding: 0.4em 0.8em;
+  text-align: left;
+}
+.prose-finclaw th {
+  background: var(--surface);
+  color: var(--primary);
+}
+.prose-finclaw tr:nth-child(even) td {
+  background: rgba(255,255,255,0.02);
+}
+.prose-finclaw hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1em 0;
+}
+
+/* Blinking cursor for streaming text */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.cursor-blink::after {
+  content: '▋';
+  color: var(--primary);
+  animation: blink 1s step-end infinite;
+  font-size: 0.8em;
+  margin-left: 2px;
+}
+
+/* Tool spinner */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.spin {
+  animation: spin 1.2s linear infinite;
+}

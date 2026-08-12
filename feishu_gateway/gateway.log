@@ -1,0 +1,1058 @@
+2026-04-26 13:40:58,659 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-26 13:40:58,659 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-26 13:40:58,659 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-26 13:40:58,659 [INFO] feishu [scheduler] Started — fires at 09:31 / 15:05 / 21:00 CST on weekdays
+2026-04-26 13:40:59,985 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-26 13:41:00,692 [ERROR] Lark connect failed, err: connecting through a SOCKS proxy requires python-socks
+2026-04-26 13:41:15,765 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 13:41:16,366 [ERROR] Lark connect failed, err: connecting through a SOCKS proxy requires python-socks
+2026-04-26 13:41:57,823 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-26 13:41:57,823 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-26 13:41:57,823 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-26 13:41:57,823 [INFO] feishu [scheduler] Started — fires at 09:31 / 15:05 / 21:00 CST on weekdays
+2026-04-26 13:41:58,785 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-26 13:41:59,367 [ERROR] Lark connect failed, err: connecting through a SOCKS proxy requires python-socks
+2026-04-26 13:42:05,371 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 13:42:05,966 [ERROR] Lark connect failed, err: connecting through a SOCKS proxy requires python-socks
+2026-04-26 13:43:20,172 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-26 13:43:20,172 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-26 13:43:20,172 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-26 13:43:20,172 [INFO] feishu [scheduler] Started — fires at 09:31 / 15:05 / 21:00 CST on weekdays
+2026-04-26 13:43:21,175 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-26 13:43:22,754 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7632939394824195014&access_key=79d99eeefdfbd16ab43b681d1af27c1c&service_id=33554678&ticket=8ea53c02-8fe4-44ea-ba84-ff0d8f3839b2 [conn_id=7632939394824195014]
+2026-04-26 13:44:06,542 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: 你好
+2026-04-26 13:44:15,366 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 你好
+2026-04-26 14:19:39,948 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: 你好
+2026-04-26 14:33:44,956 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: 你好
+2026-04-26 14:33:55,228 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 你好
+2026-04-26 16:36:32,120 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7632939394824195014]
+2026-04-26 16:36:32,121 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7632939394824195014&access_key=79d99eeefdfbd16ab43b681d1af27c1c&service_id=33554678&ticket=8ea53c02-8fe4-44ea-ba84-ff0d8f3839b2 [conn_id=7632939394824195014]
+2026-04-26 16:36:53,959 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 16:36:53,963 [ERROR] Lark connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by ProxyError('Unable to connect to proxy', NewConnectionError("HTTPSConnection(host='127.0.0.1', port=7897): Failed to establish a new connection: [Errno 61] Connection refused")))
+2026-04-26 16:38:23,964 [INFO] Lark trying to reconnect for the 2nd time
+2026-04-26 16:38:24,600 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7632984501215759585&access_key=38221432ffc4fb1d4cd6604109ec0959&service_id=33554678&ticket=55db0045-82c3-4183-9f83-d0e36c2f0f3f [conn_id=7632984501215759585]
+2026-04-26 18:05:22,717 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7632984501215759585]
+2026-04-26 18:05:22,718 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7632984501215759585&access_key=38221432ffc4fb1d4cd6604109ec0959&service_id=33554678&ticket=55db0045-82c3-4183-9f83-d0e36c2f0f3f [conn_id=7632984501215759585]
+2026-04-26 18:05:23,250 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 18:05:23,254 [ERROR] Lark connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by NameResolutionError("HTTPSConnection(host='open.feishu.cn', port=443): Failed to resolve 'open.feishu.cn' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-04-26 18:42:37,244 [INFO] Lark trying to reconnect for the 2nd time
+2026-04-26 18:42:38,665 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633016521262730176&access_key=7187aef7bb1b5f3b6d6c34d85f7581d7&service_id=33554678&ticket=5046338f-f3e8-4e63-8aae-b73cd0feb7ee [conn_id=7633016521262730176]
+2026-04-26 21:19:43,032 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633016521262730176]
+2026-04-26 21:19:43,034 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633016521262730176&access_key=7187aef7bb1b5f3b6d6c34d85f7581d7&service_id=33554678&ticket=5046338f-f3e8-4e63-8aae-b73cd0feb7ee [conn_id=7633016521262730176]
+2026-04-26 21:26:48,185 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 21:26:49,945 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633058818897464276&access_key=ea396011b16465ef56e25629e6850942&service_id=33554678&ticket=d357b2bf-8604-4494-94c1-e3491df28b6b [conn_id=7633058818897464276]
+2026-04-26 21:28:52,759 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633058818897464276]
+2026-04-26 21:28:52,760 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633058818897464276&access_key=ea396011b16465ef56e25629e6850942&service_id=33554678&ticket=d357b2bf-8604-4494-94c1-e3491df28b6b [conn_id=7633058818897464276]
+2026-04-26 21:28:55,678 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 21:28:56,649 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633059365210213341&access_key=c1759ba03ed4e68b97a8269898af5838&service_id=33554678&ticket=56715d59-4160-4a23-8b2e-ceaf0b4c91fb [conn_id=7633059365210213341]
+2026-04-26 21:56:33,847 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633059365210213341]
+2026-04-26 21:56:33,848 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633059365210213341&access_key=c1759ba03ed4e68b97a8269898af5838&service_id=33554678&ticket=56715d59-4160-4a23-8b2e-ceaf0b4c91fb [conn_id=7633059365210213341]
+2026-04-26 21:56:39,455 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 21:56:40,638 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633066519941925818&access_key=0e93d994c576f38451ff09942aee8e45&service_id=33554678&ticket=9736c98a-4f32-4e43-b35b-cda4762fb41e [conn_id=7633066519941925818]
+2026-04-26 22:12:37,935 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633066519941925818]
+2026-04-26 22:12:37,936 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633066519941925818&access_key=0e93d994c576f38451ff09942aee8e45&service_id=33554678&ticket=9736c98a-4f32-4e43-b35b-cda4762fb41e [conn_id=7633066519941925818]
+2026-04-26 22:28:25,825 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 22:28:27,324 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633074717386525636&access_key=144f2e390afc9f414bcd92892d55efe0&service_id=33554678&ticket=f7496da3-ea87-4b30-9699-41dc672ab7a9 [conn_id=7633074717386525636]
+2026-04-26 22:45:37,693 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633074717386525636]
+2026-04-26 22:45:37,694 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633074717386525636&access_key=144f2e390afc9f414bcd92892d55efe0&service_id=33554678&ticket=f7496da3-ea87-4b30-9699-41dc672ab7a9 [conn_id=7633074717386525636]
+2026-04-26 22:45:38,528 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 22:45:39,607 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633079148399938516&access_key=c6bf5fec30e070963625ffce40e2d1f5&service_id=33554678&ticket=9cbdde01-0c5b-4f85-87b1-cbd0376b6e54 [conn_id=7633079148399938516]
+2026-04-26 22:48:14,668 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633079148399938516]
+2026-04-26 22:48:14,668 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633079148399938516&access_key=c6bf5fec30e070963625ffce40e2d1f5&service_id=33554678&ticket=9cbdde01-0c5b-4f85-87b1-cbd0376b6e54 [conn_id=7633079148399938516]
+2026-04-26 23:05:34,629 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 23:05:35,853 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633084265840839637&access_key=a9a5e9eee810ef0a78471194e7a11cfc&service_id=33554678&ticket=a53603c6-d021-464e-b6c1-8c452b11c046 [conn_id=7633084265840839637]
+2026-04-26 23:23:55,083 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633084265840839637]
+2026-04-26 23:23:55,084 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633084265840839637&access_key=a9a5e9eee810ef0a78471194e7a11cfc&service_id=33554678&ticket=a53603c6-d021-464e-b6c1-8c452b11c046 [conn_id=7633084265840839637]
+2026-04-26 23:23:57,497 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 23:23:58,985 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633089030091197371&access_key=44f8e6e473d11d5f45190628fcb63176&service_id=33554678&ticket=b2fcb1d4-703c-4ab7-927d-2d257aecf080 [conn_id=7633089030091197371]
+2026-04-26 23:57:25,340 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633089030091197371]
+2026-04-26 23:57:25,341 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633089030091197371&access_key=44f8e6e473d11d5f45190628fcb63176&service_id=33554678&ticket=b2fcb1d4-703c-4ab7-927d-2d257aecf080 [conn_id=7633089030091197371]
+2026-04-26 23:57:28,772 [INFO] Lark trying to reconnect for the 1st time
+2026-04-26 23:57:30,232 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633097650413833151&access_key=a25f4a8cc7b2f104aabe59198e4ca437&service_id=33554678&ticket=d059a505-a542-44af-b246-63f11e25c851 [conn_id=7633097650413833151]
+2026-04-27 00:16:09,292 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633097650413833151]
+2026-04-27 00:16:09,293 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633097650413833151&access_key=a25f4a8cc7b2f104aabe59198e4ca437&service_id=33554678&ticket=d059a505-a542-44af-b246-63f11e25c851 [conn_id=7633097650413833151]
+2026-04-27 00:32:44,916 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 00:32:46,013 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633106745573575621&access_key=1c4434ed458c97054015e214e442c4c0&service_id=33554678&ticket=5a9cb7bc-4dce-4e0a-a93a-48260c6b31e2 [conn_id=7633106745573575621]
+2026-04-27 00:50:27,435 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633106745573575621]
+2026-04-27 00:50:27,436 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633106745573575621&access_key=1c4434ed458c97054015e214e442c4c0&service_id=33554678&ticket=5a9cb7bc-4dce-4e0a-a93a-48260c6b31e2 [conn_id=7633106745573575621]
+2026-04-27 00:50:48,166 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 00:50:49,256 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633111389670788043&access_key=be66c02522e78fa6d27ffc629b1987a7&service_id=33554678&ticket=d2d1199e-3ed7-43ec-8f4b-6c6ef4d0b71f [conn_id=7633111389670788043]
+2026-04-27 01:08:07,307 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633111389670788043]
+2026-04-27 01:08:07,307 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633111389670788043&access_key=be66c02522e78fa6d27ffc629b1987a7&service_id=33554678&ticket=d2d1199e-3ed7-43ec-8f4b-6c6ef4d0b71f [conn_id=7633111389670788043]
+2026-04-27 01:25:07,113 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 01:25:08,105 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633120250066619321&access_key=9e0db4efaf8567ad5ca9b2f094aa52ee&service_id=33554678&ticket=0f436f42-0f60-489a-b421-f0d044cee3ad [conn_id=7633120250066619321]
+2026-04-27 01:42:38,966 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633120250066619321]
+2026-04-27 01:42:38,967 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633120250066619321&access_key=9e0db4efaf8567ad5ca9b2f094aa52ee&service_id=33554678&ticket=0f436f42-0f60-489a-b421-f0d044cee3ad [conn_id=7633120250066619321]
+2026-04-27 01:42:41,452 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 01:42:42,535 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633124781441436602&access_key=c7df0825cd32bf07b397e12270d05c38&service_id=33554678&ticket=89080d5b-2218-4632-bf23-5a5aae02325f [conn_id=7633124781441436602]
+2026-04-27 01:59:43,379 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633124781441436602]
+2026-04-27 01:59:43,380 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633124781441436602&access_key=c7df0825cd32bf07b397e12270d05c38&service_id=33554678&ticket=89080d5b-2218-4632-bf23-5a5aae02325f [conn_id=7633124781441436602]
+2026-04-27 02:15:47,029 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 02:15:48,063 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633133308826143707&access_key=7b6f21cf47b84221c5633ca2eca3ad69&service_id=33554678&ticket=555c6ee9-d46b-46d8-953f-385047d430ce [conn_id=7633133308826143707]
+2026-04-27 02:32:28,711 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633133308826143707]
+2026-04-27 02:32:28,711 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633133308826143707&access_key=7b6f21cf47b84221c5633ca2eca3ad69&service_id=33554678&ticket=555c6ee9-d46b-46d8-953f-385047d430ce [conn_id=7633133308826143707]
+2026-04-27 02:32:49,374 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 02:32:50,697 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633137673377745860&access_key=329df1165a5b300837e9fcc5eb6c7d2d&service_id=33554678&ticket=28e7fc6b-b940-4fe7-8742-39e93acbd0bd [conn_id=7633137673377745860]
+2026-04-27 02:50:05,123 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633137673377745860]
+2026-04-27 02:50:05,124 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633137673377745860&access_key=329df1165a5b300837e9fcc5eb6c7d2d&service_id=33554678&ticket=28e7fc6b-b940-4fe7-8742-39e93acbd0bd [conn_id=7633137673377745860]
+2026-04-27 03:07:14,268 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 03:07:16,032 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633146562033650629&access_key=be8f6f8833acacb72ac2cfc79c6d1cf2&service_id=33554678&ticket=eef3e226-4d4e-414a-91cc-32a1c66cbfcd [conn_id=7633146562033650629]
+2026-04-27 03:24:55,035 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633146562033650629]
+2026-04-27 03:24:55,036 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633146562033650629&access_key=be8f6f8833acacb72ac2cfc79c6d1cf2&service_id=33554678&ticket=eef3e226-4d4e-414a-91cc-32a1c66cbfcd [conn_id=7633146562033650629]
+2026-04-27 03:42:40,205 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 03:42:41,425 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633155695994915808&access_key=c45a963ba94dae657de173d9ddfdc7d5&service_id=33554678&ticket=e4b569fd-92a6-4dd0-ad65-e4d9d6a93544 [conn_id=7633155695994915808]
+2026-04-27 04:00:41,992 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633155695994915808]
+2026-04-27 04:00:41,993 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633155695994915808&access_key=c45a963ba94dae657de173d9ddfdc7d5&service_id=33554678&ticket=e4b569fd-92a6-4dd0-ad65-e4d9d6a93544 [conn_id=7633155695994915808]
+2026-04-27 04:00:43,247 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 04:00:44,328 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633160338100227025&access_key=0855993949834cdb2888a935153b6b73&service_id=33554678&ticket=eec0c9ea-2519-43bc-934e-2f854db7e967 [conn_id=7633160338100227025]
+2026-04-27 04:18:51,909 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633160338100227025]
+2026-04-27 04:18:51,909 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633160338100227025&access_key=0855993949834cdb2888a935153b6b73&service_id=33554678&ticket=eec0c9ea-2519-43bc-934e-2f854db7e967 [conn_id=7633160338100227025]
+2026-04-27 04:18:55,646 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 04:18:56,960 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633165034654927821&access_key=b0ec08ebee76be63a0ec4f80fdce42f7&service_id=33554678&ticket=2c38de4e-db7b-40f0-8086-578191d6017c [conn_id=7633165034654927821]
+2026-04-27 04:34:34,370 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633165034654927821]
+2026-04-27 04:34:34,371 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633165034654927821&access_key=b0ec08ebee76be63a0ec4f80fdce42f7&service_id=33554678&ticket=2c38de4e-db7b-40f0-8086-578191d6017c [conn_id=7633165034654927821]
+2026-04-27 04:50:31,469 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 04:50:33,059 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633173174045854658&access_key=f554e6c1265ed65e282932d1fafa23a0&service_id=33554678&ticket=e2d2716a-db5a-46e1-b199-51b3b01331ba [conn_id=7633173174045854658]
+2026-04-27 05:09:02,504 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633173174045854658]
+2026-04-27 05:09:02,504 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633173174045854658&access_key=f554e6c1265ed65e282932d1fafa23a0&service_id=33554678&ticket=e2d2716a-db5a-46e1-b199-51b3b01331ba [conn_id=7633173174045854658]
+2026-04-27 05:09:07,604 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 05:09:08,669 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633177968978201549&access_key=64d6ecdd9897f661d7b0dba737bb884d&service_id=33554678&ticket=d980ef25-bc0d-4d00-ae7c-364cbc16c745 [conn_id=7633177968978201549]
+2026-04-27 05:14:44,945 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633177968978201549]
+2026-04-27 05:14:44,946 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633177968978201549&access_key=64d6ecdd9897f661d7b0dba737bb884d&service_id=33554678&ticket=d980ef25-bc0d-4d00-ae7c-364cbc16c745 [conn_id=7633177968978201549]
+2026-04-27 05:30:56,217 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 05:30:57,276 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633183597315099592&access_key=933674d3a513c51f526d02c75bbec71d&service_id=33554678&ticket=80f4bab2-b6b3-4167-9786-b7d1c15aeea2 [conn_id=7633183597315099592]
+2026-04-27 05:49:24,069 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633183597315099592]
+2026-04-27 05:49:24,070 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633183597315099592&access_key=933674d3a513c51f526d02c75bbec71d&service_id=33554678&ticket=80f4bab2-b6b3-4167-9786-b7d1c15aeea2 [conn_id=7633183597315099592]
+2026-04-27 05:49:28,387 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 05:49:29,387 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633188380381531088&access_key=3fa33cb803afa07b2c9c4ef87e0163fe&service_id=33554678&ticket=76565b9d-d720-4dd3-a72c-b768649d53bd [conn_id=7633188380381531088]
+2026-04-27 06:05:24,738 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633188380381531088]
+2026-04-27 06:05:24,739 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633188380381531088&access_key=3fa33cb803afa07b2c9c4ef87e0163fe&service_id=33554678&ticket=76565b9d-d720-4dd3-a72c-b768649d53bd [conn_id=7633188380381531088]
+2026-04-27 06:21:41,296 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 06:21:42,336 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633196678165793749&access_key=4864bfead4675981ee33c0c9531d2909&service_id=33554678&ticket=5abf8b17-d30e-420a-8155-aa09a031394e [conn_id=7633196678165793749]
+2026-04-27 06:38:06,183 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633196678165793749]
+2026-04-27 06:38:06,184 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633196678165793749&access_key=4864bfead4675981ee33c0c9531d2909&service_id=33554678&ticket=5abf8b17-d30e-420a-8155-aa09a031394e [conn_id=7633196678165793749]
+2026-04-27 06:54:23,841 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 06:54:24,848 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633205104568716249&access_key=b55877e3dbfdf05d3f9be1c5ff000011&service_id=33554678&ticket=d276bcf4-0d19-4d69-bb6d-6d4003fa1412 [conn_id=7633205104568716249]
+2026-04-27 07:01:47,325 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633205104568716249]
+2026-04-27 07:01:47,325 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633205104568716249&access_key=b55877e3dbfdf05d3f9be1c5ff000011&service_id=33554678&ticket=d276bcf4-0d19-4d69-bb6d-6d4003fa1412 [conn_id=7633205104568716249]
+2026-04-27 07:15:19,297 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 07:15:20,442 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633210484193741771&access_key=e73ad44173342c6fd0a09f417e2e00ef&service_id=33554678&ticket=b9b7958b-e26a-4244-97d0-0b1398b6c230 [conn_id=7633210484193741771]
+2026-04-27 07:33:13,868 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633210484193741771]
+2026-04-27 07:33:13,869 [WARNING] Lark ping failed, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633210484193741771]
+2026-04-27 07:33:13,869 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633210484193741771&access_key=e73ad44173342c6fd0a09f417e2e00ef&service_id=33554678&ticket=b9b7958b-e26a-4244-97d0-0b1398b6c230 [conn_id=7633210484193741771]
+2026-04-27 07:49:01,908 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 07:49:02,916 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633219160403594203&access_key=d5d48a7cc5cb3a5051e89784daad0f70&service_id=33554678&ticket=64699e4c-7de4-4ea5-bd40-0cfb3b0e379d [conn_id=7633219160403594203]
+2026-04-27 07:56:12,153 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633219160403594203]
+2026-04-27 07:56:12,153 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633219160403594203&access_key=d5d48a7cc5cb3a5051e89784daad0f70&service_id=33554678&ticket=64699e4c-7de4-4ea5-bd40-0cfb3b0e379d [conn_id=7633219160403594203]
+2026-04-27 07:56:13,309 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 07:56:14,368 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633221047789112281&access_key=d0611ee045240148f7d0f1c288fba00a&service_id=33554678&ticket=8af1b4fe-aaf3-47dd-ad67-cd10c82d5395 [conn_id=7633221047789112281]
+2026-04-27 08:12:58,070 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633221047789112281]
+2026-04-27 08:12:58,072 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633221047789112281&access_key=d0611ee045240148f7d0f1c288fba00a&service_id=33554678&ticket=8af1b4fe-aaf3-47dd-ad67-cd10c82d5395 [conn_id=7633221047789112281]
+2026-04-27 08:28:56,338 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 08:28:59,139 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633229462163279029&access_key=04bb0a35d389679f2a6bc962790bf8ae&service_id=33554678&ticket=f5cba685-5771-4154-b5d3-d03d260625e6 [conn_id=7633229462163279029]
+2026-04-27 08:46:50,527 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633229462163279029]
+2026-04-27 08:46:50,527 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633229462163279029&access_key=04bb0a35d389679f2a6bc962790bf8ae&service_id=33554678&ticket=f5cba685-5771-4154-b5d3-d03d260625e6 [conn_id=7633229462163279029]
+2026-04-27 08:47:57,510 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 08:47:58,698 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633234364913978577&access_key=f1c8500ed96428053b78effb61017e6f&service_id=33554678&ticket=f27cbd11-9a55-494d-be61-0003f7858f8b [conn_id=7633234364913978577]
+2026-04-27 08:51:17,034 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633234364913978577]
+2026-04-27 08:51:17,036 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633234364913978577&access_key=f1c8500ed96428053b78effb61017e6f&service_id=33554678&ticket=f27cbd11-9a55-494d-be61-0003f7858f8b [conn_id=7633234364913978577]
+2026-04-27 08:53:18,928 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 08:53:20,042 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633235734333951160&access_key=8cf14c8d4adc1020e3dd7efb630bf1a4&service_id=33554678&ticket=978b1a17-786a-4188-947a-f437bc6ba2fe [conn_id=7633235734333951160]
+2026-04-27 08:54:42,012 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633235734333951160]
+2026-04-27 08:54:42,013 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633235734333951160&access_key=8cf14c8d4adc1020e3dd7efb630bf1a4&service_id=33554678&ticket=978b1a17-786a-4188-947a-f437bc6ba2fe [conn_id=7633235734333951160]
+2026-04-27 08:54:54,304 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 08:54:55,689 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633236129089768628&access_key=84d16745a2b1632d21acbcfb6818ec93&service_id=33554678&ticket=f9cbb3fd-f7a6-4093-a4d5-82d1c4bec2b9 [conn_id=7633236129089768628]
+2026-04-27 09:31:13,619 [INFO] feishu [scheduler] Firing 早间操作
+2026-04-27 09:31:23,440 [INFO] feishu   tool: None
+2026-04-27 09:31:30,607 [INFO] feishu   tool: None
+2026-04-27 09:31:39,494 [INFO] feishu   tool: None
+2026-04-27 09:31:51,768 [INFO] feishu   tool: None
+2026-04-27 12:29:52,782 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633236129089768628]
+2026-04-27 12:29:52,785 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633236129089768628&access_key=84d16745a2b1632d21acbcfb6818ec93&service_id=33554678&ticket=f9cbb3fd-f7a6-4093-a4d5-82d1c4bec2b9 [conn_id=7633236129089768628]
+2026-04-27 12:30:12,478 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 12:30:15,623 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633291647996300494&access_key=a8801e15170279e9794afcdff7db57d8&service_id=33554678&ticket=59fa837c-3afd-43f0-a116-ef95bd0f3896 [conn_id=7633291647996300494]
+2026-04-27 13:16:01,936 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633291647996300494]
+2026-04-27 13:16:01,941 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633291647996300494&access_key=a8801e15170279e9794afcdff7db57d8&service_id=33554678&ticket=59fa837c-3afd-43f0-a116-ef95bd0f3896 [conn_id=7633291647996300494]
+2026-04-27 13:16:15,125 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 13:16:18,157 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633303464693943478&access_key=79fee8227ebd9fac5c30d7c66f311ce2&service_id=33554678&ticket=8eb3e7e5-7a3e-4a45-ac5b-d7b804bb252d [conn_id=7633303464693943478]
+2026-04-27 14:40:12,184 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633303464693943478]
+2026-04-27 14:40:12,188 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633303464693943478&access_key=79fee8227ebd9fac5c30d7c66f311ce2&service_id=33554678&ticket=8eb3e7e5-7a3e-4a45-ac5b-d7b804bb252d [conn_id=7633303464693943478]
+2026-04-27 14:40:20,719 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 14:40:31,891 [ERROR] Lark connect failed, err: 
+2026-04-27 14:42:01,893 [INFO] Lark trying to reconnect for the 2nd time
+2026-04-27 14:42:06,105 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633325599579802803&access_key=b489019a839437985936ddc7b598f6db&service_id=33554678&ticket=26457b6a-893f-48de-a91a-09a62467e50a [conn_id=7633325599579802803]
+2026-04-27 15:05:17,104 [INFO] feishu [scheduler] Firing 收盘复盘
+2026-04-27 15:05:30,867 [INFO] feishu   tool: None
+2026-04-27 15:05:40,907 [INFO] feishu   tool: None
+2026-04-27 15:05:49,543 [INFO] feishu   tool: None
+2026-04-27 15:05:58,949 [INFO] feishu   tool: None
+2026-04-27 15:06:15,149 [INFO] feishu   tool: None
+2026-04-27 19:19:25,141 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633325599579802803]
+2026-04-27 19:19:25,146 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633325599579802803&access_key=b489019a839437985936ddc7b598f6db&service_id=33554678&ticket=26457b6a-893f-48de-a91a-09a62467e50a [conn_id=7633325599579802803]
+2026-04-27 19:19:42,517 [INFO] Lark trying to reconnect for the 1st time
+2026-04-27 19:19:46,303 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633397176294771923&access_key=3c66eaeefca09e7b2c781bed0ac0a36f&service_id=33554678&ticket=60c08d35-769b-4f52-8587-ce7dade73d8d [conn_id=7633397176294771923]
+2026-04-27 20:11:59,902 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 你好
+2026-04-27 20:12:35,550 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: 帮我查看下我的仓位
+2026-04-27 20:12:46,947 [INFO] feishu   tool: None
+2026-04-27 20:12:55,916 [INFO] feishu   tool: None
+2026-04-27 20:20:53,826 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-04-27 20:21:08,597 [INFO] feishu   tool: None
+2026-04-27 20:21:18,923 [INFO] feishu   tool: None
+2026-04-27 20:21:28,375 [INFO] feishu   tool: None
+2026-04-27 20:21:38,661 [INFO] feishu   tool: None
+2026-04-27 20:22:13,221 [INFO] feishu   tool: None
+2026-04-27 20:22:13,224 [INFO] feishu   tool: None
+2026-04-27 20:22:13,224 [INFO] feishu   tool: None
+2026-04-27 20:22:13,226 [INFO] feishu   tool: None
+2026-04-27 20:23:00,986 [INFO] feishu   tool: None
+2026-04-27 20:23:33,389 [INFO] feishu   tool: None
+2026-04-28 09:31:21,373 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 09:31:21,375 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 09:31:21,377 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 09:31:21,379 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 09:31:21,381 [INFO] feishu [scheduler] Firing 早间操作
+2026-04-28 09:31:46,256 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 09:31:47,847 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633617213429779659&access_key=bc1e812e2f8f6287f1fc634bfed06bff&service_id=33554678&ticket=c0793be6-37f5-48cb-b5c6-f48f1d5c36ea [conn_id=7633617213429779659]
+2026-04-28 09:32:27,856 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 hi
+2026-04-28 09:34:08,869 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633617213429779659]
+2026-04-28 09:34:08,873 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633617213429779659&access_key=bc1e812e2f8f6287f1fc634bfed06bff&service_id=33554678&ticket=c0793be6-37f5-48cb-b5c6-f48f1d5c36ea [conn_id=7633617213429779659]
+2026-04-28 09:34:17,426 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 09:34:17,927 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633617874364239069&access_key=b1a75c12ff84d0a1943b4d76a9f4fb58&service_id=33554678&ticket=9ed1d229-6c41-4a9d-8c8c-64fab76a98ec [conn_id=7633617874364239069]
+2026-04-28 09:34:37,567 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 09:34:37,568 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 09:34:37,568 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 09:34:37,569 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 09:34:42,616 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 09:34:43,026 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633617991092456404&access_key=c6736e8ae9951331170caf367183f073&service_id=33554678&ticket=9ddfc0e9-6b70-47c8-8070-cb63868d8c92 [conn_id=7633617991092456404]
+2026-04-28 09:35:11,258 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 hi
+2026-04-28 09:35:44,419 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 帮我查看下我的仓位
+2026-04-28 09:37:32,846 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 我现在持有哪些股票
+2026-04-28 09:50:40,279 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 09:50:40,280 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 09:50:40,280 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 09:50:40,281 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 09:50:45,448 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 09:50:45,913 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633622133386005446&access_key=19e6cae614763a0dcd43e5c8e9356144&service_id=33554678&ticket=912a4e5f-f28a-41f9-b010-850a394587d6 [conn_id=7633622133386005446]
+2026-04-28 09:50:52,264 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 查看我的持仓
+2026-04-28 09:55:39,812 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 持仓情况
+2026-04-28 09:56:13,166 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 查看miniqmt的持仓情况
+2026-04-28 10:02:36,761 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 帮我清空仓位
+2026-04-28 11:19:01,677 [ERROR] Lark receive message loop exit, err: received 3003 (registered) ping_timeout; then sent 3003 (registered) ping_timeout [conn_id=7633622133386005446]
+2026-04-28 11:19:01,706 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633622133386005446&access_key=19e6cae614763a0dcd43e5c8e9356144&service_id=33554678&ticket=912a4e5f-f28a-41f9-b010-850a394587d6 [conn_id=7633622133386005446]
+2026-04-28 11:19:08,464 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 11:19:09,025 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633644919229205695&access_key=55fee5f9db774534c6cf6496b3c0c274&service_id=33554678&ticket=c1b8fa12-45e0-453c-bd1e-43821c090269 [conn_id=7633644919229205695]
+2026-04-28 13:25:02,370 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633644919229205695]
+2026-04-28 13:25:02,370 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633644919229205695&access_key=55fee5f9db774534c6cf6496b3c0c274&service_id=33554678&ticket=c1b8fa12-45e0-453c-bd1e-43821c090269 [conn_id=7633644919229205695]
+2026-04-28 13:25:12,542 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 13:25:13,052 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633677385321483464&access_key=2871a673314b92a572e920d06c0d46ab&service_id=33554678&ticket=2c6febfe-8167-4f28-9777-649732192cab [conn_id=7633677385321483464]
+2026-04-28 13:44:35,288 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 13:44:35,289 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 13:44:35,289 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 13:44:35,290 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 13:44:55,217 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 13:44:57,217 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633682442272902329&access_key=5a5198a03439bc9d2150fcc54f5b6adc&service_id=33554678&ticket=27263ef7-2616-4b0d-96df-77affbab4cdd [conn_id=7633682442272902329]
+2026-04-28 13:48:14,632 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 看下我的仓位里面哪个股票损失的最多
+2026-04-28 13:49:36,615 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633682442272902329]
+2026-04-28 13:49:36,616 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633682442272902329&access_key=5a5198a03439bc9d2150fcc54f5b6adc&service_id=33554678&ticket=27263ef7-2616-4b0d-96df-77affbab4cdd [conn_id=7633682442272902329]
+2026-04-28 13:49:51,469 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 13:49:51,941 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633683742884400064&access_key=a7fa8f9e62a19b7cc8d649bf4b062f2c&service_id=33554678&ticket=54b3a8ef-2464-4ed6-84e5-a01d30d97c0e [conn_id=7633683742884400064]
+2026-04-28 13:50:17,375 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 看下我的仓位里面哪只股票损失的最多
+2026-04-28 13:50:51,610 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 13:50:51,611 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 13:50:51,611 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 13:50:51,613 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 13:50:56,893 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 13:50:57,322 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633684023714188228&access_key=cea2731b0644ea9410e16f272de1a850&service_id=33554678&ticket=3ba32d21-2d1d-47f1-919a-3ac41b111e52 [conn_id=7633684023714188228]
+2026-04-28 13:51:20,906 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 看下我的哪只股票损失的最惨重
+2026-04-28 14:21:26,814 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633684023714188228]
+2026-04-28 14:21:26,816 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633684023714188228&access_key=cea2731b0644ea9410e16f272de1a850&service_id=33554678&ticket=3ba32d21-2d1d-47f1-919a-3ac41b111e52 [conn_id=7633684023714188228]
+2026-04-28 14:21:30,262 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 14:21:30,700 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633691886805683164&access_key=cd69ac1a8a7346377ce57a18cbacdac2&service_id=33554678&ticket=ed7e84e1-4a4d-4d95-8aab-8994e2e6a34f [conn_id=7633691886805683164]
+2026-04-28 16:12:06,491 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633691886805683164]
+2026-04-28 16:12:06,492 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633691886805683164&access_key=cd69ac1a8a7346377ce57a18cbacdac2&service_id=33554678&ticket=ed7e84e1-4a4d-4d95-8aab-8994e2e6a34f [conn_id=7633691886805683164]
+2026-04-28 16:12:13,928 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 16:12:14,601 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633720390700354508&access_key=8fcc2b83b62d745cf56ed946879ab0e3&service_id=33554678&ticket=3dbc51d9-4526-48e6-afbf-a2f8ab63800a [conn_id=7633720390700354508]
+2026-04-28 16:15:29,065 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 16:15:29,066 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 16:15:29,066 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 16:15:29,068 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 16:15:34,399 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 16:15:34,988 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633721276205010130&access_key=7d3b7de54cfa983cded6be161be3f519&service_id=33554678&ticket=a0843f23-24f1-4a33-83ef-63c290fe4915 [conn_id=7633721276205010130]
+2026-04-28 16:16:03,131 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 hi， 看下我今天哪些股票可以卖出
+2026-04-28 16:16:07,385 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-04-28 18:27:52,082 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633721276205010130]
+2026-04-28 18:27:52,110 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633721276205010130&access_key=7d3b7de54cfa983cded6be161be3f519&service_id=33554678&ticket=a0843f23-24f1-4a33-83ef-63c290fe4915 [conn_id=7633721276205010130]
+2026-04-28 18:27:59,101 [INFO] Lark trying to reconnect for the 1st time
+2026-04-28 18:27:59,595 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633755416623090639&access_key=3721fcbef360577f597d807e36d1ad22&service_id=33554678&ticket=42c80a82-ec67-4ec2-bcb6-72c6efcc54a1 [conn_id=7633755416623090639]
+2026-04-28 18:50:17,355 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 18:50:17,357 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 18:50:17,357 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 18:50:17,358 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 18:50:35,848 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 18:50:36,472 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633761219913747400&access_key=7ca3db9ebbfaac2167873d922bc9414a&service_id=33554678&ticket=d3067650-bae4-4812-a086-8914420c0496 [conn_id=7633761219913747400]
+2026-04-28 18:52:17,361 [INFO] feishu [scheduler] Firing 研究台
+2026-04-28 18:52:23,998 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-04-28 18:56:42,656 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 18:56:42,657 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 18:56:42,657 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 18:56:42,658 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 18:56:48,286 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 18:56:48,746 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633762824317946826&access_key=05f8acf8b3bd6f0ed1f80077ebe08028&service_id=33554678&ticket=20483fa8-9cf2-4c24-991b-28a30042a269 [conn_id=7633762824317946826]
+2026-04-28 19:00:12,665 [INFO] feishu [scheduler] Firing 研究台
+2026-04-28 19:00:16,935 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-04-28 19:17:07,986 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 19:17:07,987 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 19:17:07,987 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 19:17:07,988 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 19:17:13,152 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 19:17:15,261 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633768095228251361&access_key=c9f687a53f377f745d6a4b9f2aa41f73&service_id=33554678&ticket=edec2d82-eedd-47ed-a6dd-a967155913f7 [conn_id=7633768095228251361]
+2026-04-28 19:18:07,990 [INFO] feishu [scheduler] Firing 研究台
+2026-04-28 19:27:13,162 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-28 19:27:13,167 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 19:28:08,120 [ERROR] feishu FinClaw call error: timed out
+2026-04-28 19:29:05,534 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7633768095228251361]
+2026-04-28 19:29:05,536 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633768095228251361&access_key=c9f687a53f377f745d6a4b9f2aa41f73&service_id=33554678&ticket=edec2d82-eedd-47ed-a6dd-a967155913f7 [conn_id=7633768095228251361]
+2026-04-28 19:29:36,850 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 19:29:36,851 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 19:29:36,851 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 19:29:36,853 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 19:29:42,147 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 19:29:42,661 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633771319540698296&access_key=e782d5554aaa278564c4e6b2b35435fc&service_id=33554678&ticket=eb37cecb-7e4d-47d2-97fd-af5d6c48edaa [conn_id=7633771319540698296]
+2026-04-28 19:31:06,856 [INFO] feishu [scheduler] Firing 研究台
+2026-04-28 19:31:11,767 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-04-28 19:39:42,159 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-28 19:39:42,163 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 19:40:31,053 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-28 19:40:31,054 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-28 19:40:31,054 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-28 19:40:31,056 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-28 19:40:36,282 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-28 19:40:36,853 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633774125265669079&access_key=d3a348ef47c9bc906d399d01ba32cc27&service_id=33554678&ticket=26adc806-79bf-434d-a636-f99dd9ccf512 [conn_id=7633774125265669079]
+2026-04-28 19:41:01,057 [INFO] feishu [scheduler] Firing 研究台
+2026-04-28 19:41:13,131 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-04-28 19:50:36,289 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-28 19:50:36,290 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 20:00:36,294 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-28 20:00:36,298 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 20:10:36,303 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-28 20:10:36,306 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 23:07:21,457 [WARNING] feishu [watchdog] No WS activity for 10605s — forcing reconnect
+2026-04-28 23:07:21,493 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-28 23:30:33,306 [ERROR] Lark receive message loop exit, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633774125265669079]
+2026-04-28 23:30:33,307 [WARNING] Lark ping failed, err: sent 1011 (internal error) keepalive ping timeout; no close frame received [conn_id=7633774125265669079]
+2026-04-28 23:30:33,309 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7633774125265669079&access_key=d3a348ef47c9bc906d399d01ba32cc27&service_id=33554678&ticket=26adc806-79bf-434d-a636-f99dd9ccf512 [conn_id=7633774125265669079]
+2026-04-30 15:21:49,039 [INFO] feishu FinClaw Feishu Gateway starting
+2026-04-30 15:21:49,039 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-04-30 15:21:49,039 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-04-30 15:21:49,041 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-04-30 15:22:20,515 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-04-30 15:22:21,108 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634449767556811967&access_key=4149a6014570b07a65af11395fa00937&service_id=33554678&ticket=fc819eef-a8f6-4497-b1af-c82a7c802e5f [conn_id=7634449767556811967]
+2026-04-30 15:22:55,690 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 分析下我的股票
+2026-04-30 15:24:31,097 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 分析下我的股票
+2026-04-30 15:35:20,526 [WARNING] feishu [watchdog] No WS activity for 649s — forcing reconnect
+2026-04-30 15:35:20,558 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 15:42:00,736 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634449767556811967]
+2026-04-30 15:42:00,738 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634449767556811967&access_key=4149a6014570b07a65af11395fa00937&service_id=33554678&ticket=fc819eef-a8f6-4497-b1af-c82a7c802e5f [conn_id=7634449767556811967]
+2026-04-30 15:42:00,906 [INFO] Lark trying to reconnect for the 1st time
+2026-04-30 15:42:02,526 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634454813522037942&access_key=a8fc9e868dcb508d526ddd40e92a75ea&service_id=33554678&ticket=b9443aac-c917-43e2-b118-adf8a38d95dc [conn_id=7634454813522037942]
+2026-04-30 15:45:20,563 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-30 15:45:20,593 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 15:55:39,721 [WARNING] feishu [watchdog] No WS activity for 619s — forcing reconnect
+2026-04-30 15:55:39,752 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 16:05:39,758 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-30 16:05:39,787 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 16:09:59,090 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634454813522037942]
+2026-04-30 16:09:59,117 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634454813522037942&access_key=a8fc9e868dcb508d526ddd40e92a75ea&service_id=33554678&ticket=b9443aac-c917-43e2-b118-adf8a38d95dc [conn_id=7634454813522037942]
+2026-04-30 16:10:14,315 [INFO] Lark trying to reconnect for the 1st time
+2026-04-30 16:10:19,356 [ERROR] Lark connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-30 16:11:49,360 [INFO] Lark trying to reconnect for the 2nd time
+2026-04-30 16:11:51,427 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634462510632848577&access_key=97d5c72e7f3c2c1f04b5f58d310e9c24&service_id=33554678&ticket=316b91e7-ce62-4dc7-ac58-c3f20202da27 [conn_id=7634462510632848577]
+2026-04-30 16:15:39,794 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-30 16:15:39,826 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 16:25:39,832 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-04-30 16:25:39,862 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 16:42:39,414 [WARNING] feishu [watchdog] No WS activity for 1020s — forcing reconnect
+2026-04-30 16:42:39,502 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634462510632848577]
+2026-04-30 16:42:39,588 [WARNING] Lark ping failed, err: no close frame received or sent [conn_id=7634462510632848577]
+2026-04-30 16:42:39,712 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634462510632848577&access_key=97d5c72e7f3c2c1f04b5f58d310e9c24&service_id=33554678&ticket=316b91e7-ce62-4dc7-ac58-c3f20202da27 [conn_id=7634462510632848577]
+2026-04-30 16:42:39,721 [ERROR] Lark connect failed, err: This event loop is already running
+2026-04-30 17:00:02,842 [INFO] Lark trying to reconnect for the 1st time
+2026-05-01 09:36:59,073 [ERROR] Lark connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-05-01 09:37:15,869 [WARNING] feishu [watchdog] No WS activity for 60876s — forcing reconnect
+2026-05-01 09:37:15,871 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 09:38:29,091 [INFO] Lark trying to reconnect for the 2nd time
+2026-05-01 09:38:32,207 [ERROR] Lark connect failed, err: HTTPSConnectionPool(host='open.feishu.cn', port=443): Max retries exceeded with url: /callback/ws/endpoint (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-05-01 09:40:02,220 [INFO] Lark trying to reconnect for the 3rd time
+2026-05-01 09:40:05,295 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634732643611856071&access_key=a4c9ee734b940c269243178e9e8a426d&service_id=33554678&ticket=ce52da1e-a442-4f75-9f87-677daf5634d1 [conn_id=7634732643611856071]
+2026-05-01 09:43:17,603 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 09:43:17,603 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 09:43:17,603 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 09:43:17,604 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 09:43:39,075 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 09:43:40,999 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634733554199465147&access_key=2871990598259e7074b815db049a4436&service_id=33554678&ticket=1ff62962-6f12-484d-b374-37e7dedeb59a [conn_id=7634733554199465147]
+2026-05-01 09:43:57,777 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 盘中检查
+2026-05-01 09:46:38,127 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 盘中检查
+2026-05-01 09:53:37,908 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634733554199465147]
+2026-05-01 09:53:37,909 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634733554199465147&access_key=2871990598259e7074b815db049a4436&service_id=33554678&ticket=1ff62962-6f12-484d-b374-37e7dedeb59a [conn_id=7634733554199465147]
+2026-05-01 09:53:55,607 [INFO] Lark trying to reconnect for the 1st time
+2026-05-01 09:53:56,043 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634736207474035895&access_key=138d69af1facf7e1f7f2afbfc7551454&service_id=33554678&ticket=0d51c20f-a1ee-42ba-9127-e73b76454f78 [conn_id=7634736207474035895]
+2026-05-01 09:53:57,881 [ERROR] feishu FinClaw call error: timed out
+2026-05-01 09:54:35,695 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 盘中检查
+2026-05-01 09:56:44,382 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-05-01 09:58:17,904 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 收盘后分析
+2026-05-01 10:08:39,107 [WARNING] feishu [watchdog] No WS activity for 621s — forcing reconnect
+2026-05-01 10:08:39,134 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 10:18:39,138 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 10:18:39,143 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 10:35:55,164 [WARNING] feishu [watchdog] No WS activity for 1036s — forcing reconnect
+2026-05-01 10:35:55,373 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 10:36:30,066 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634736207474035895]
+2026-05-01 10:36:30,068 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634736207474035895&access_key=138d69af1facf7e1f7f2afbfc7551454&service_id=33554678&ticket=0d51c20f-a1ee-42ba-9127-e73b76454f78 [conn_id=7634736207474035895]
+2026-05-01 10:36:32,144 [INFO] Lark trying to reconnect for the 1st time
+2026-05-01 10:36:32,678 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634747184534031565&access_key=b91c6362282df8965c4cd4f24f46da07&service_id=33554678&ticket=ddf1dbf8-12ff-40d2-b3c2-d15630e30b58 [conn_id=7634747184534031565]
+2026-05-01 10:45:55,376 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 10:45:55,378 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 10:46:45,608 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 11:58:06,302 [WARNING] feishu [watchdog] No WS activity for 4281s — forcing reconnect
+2026-05-01 11:58:06,303 [ERROR] feishu FinClaw call error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-05-01 11:58:06,448 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 11:58:33,016 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634747184534031565]
+2026-05-01 11:58:33,018 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634747184534031565&access_key=b91c6362282df8965c4cd4f24f46da07&service_id=33554678&ticket=ddf1dbf8-12ff-40d2-b3c2-d15630e30b58 [conn_id=7634747184534031565]
+2026-05-01 11:58:35,676 [INFO] Lark trying to reconnect for the 1st time
+2026-05-01 11:58:36,066 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634768326300830909&access_key=da1b75ea0ef4f07ade70aced267efdb2&service_id=33554678&ticket=dccfe114-c499-4cd2-9adc-19db261a582d [conn_id=7634768326300830909]
+2026-05-01 12:00:06,061 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 12:10:06,093 [ERROR] feishu FinClaw call error: timed out
+2026-05-01 12:10:06,451 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 12:10:06,453 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 12:20:06,457 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 12:20:06,460 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 12:28:11,543 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 12:28:11,544 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 12:28:11,544 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 12:28:11,545 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 12:28:18,192 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 12:28:18,584 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634775977348222139&access_key=aeb19aa324cfb1ee6d730cd61b7d70fb&service_id=33554678&ticket=37363f4d-60bd-4ece-88b8-5cd1c120a92f [conn_id=7634775977348222139]
+2026-05-01 12:28:55,358 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 13:36:34,060 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 13:36:34,061 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 13:36:34,061 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 13:36:34,062 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 13:37:03,124 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 13:37:03,764 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634793714045127861&access_key=e70a0b13f056085db649fc7abf64fe42&service_id=33554678&ticket=cd63f5d1-5ada-4cd3-9102-708b32ee7efd [conn_id=7634793714045127861]
+2026-05-01 13:37:19,439 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 13:47:19,543 [ERROR] feishu FinClaw call error: timed out
+2026-05-01 13:48:03,138 [WARNING] feishu [watchdog] No WS activity for 644s — forcing reconnect
+2026-05-01 13:48:03,140 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 13:49:12,073 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 13:49:12,074 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 13:49:12,074 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 13:49:12,075 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 13:49:18,768 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 13:49:20,184 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634796854010629310&access_key=48c6ddda2baf6a29bf27521a6cf8325c&service_id=33554678&ticket=567e67b3-6355-4d26-bb1d-2198584d36d6 [conn_id=7634796854010629310]
+2026-05-01 13:49:29,101 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 13:49:37,889 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7634796854010629310]
+2026-05-01 13:49:37,890 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634796854010629310&access_key=48c6ddda2baf6a29bf27521a6cf8325c&service_id=33554678&ticket=567e67b3-6355-4d26-bb1d-2198584d36d6 [conn_id=7634796854010629310]
+2026-05-01 13:49:39,466 [INFO] Lark trying to reconnect for the 1st time
+2026-05-01 13:49:39,783 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634796955037895886&access_key=e5e6ffc40e6a39bc8d1d0e6b4e82574a&service_id=33554678&ticket=006b0d1a-6461-4834-a1d3-fddba1042a61 [conn_id=7634796955037895886]
+2026-05-01 13:49:50,944 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 13:49:50,944 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 13:49:50,944 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 13:49:50,947 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 13:49:55,693 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 13:49:55,994 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634796992032967863&access_key=fa7b719761a0d99dc7573da39442df62&service_id=33554678&ticket=2055b2aa-d19c-4f17-b43b-857075fd4318 [conn_id=7634796992032967863]
+2026-05-01 13:50:02,819 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 13:56:42,138 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-01 13:56:42,139 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-01 13:56:42,139 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-01 13:56:42,141 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-01 13:56:47,025 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-01 13:56:47,380 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7634798794941172943&access_key=1ad82e8d2b20c017dc21f7db2b793c90&service_id=33554678&ticket=d003e191-ba76-4b91-a53d-f14b256a083a [conn_id=7634798794941172943]
+2026-05-01 14:06:47,035 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 14:06:47,045 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 14:14:40,836 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 研究台
+2026-05-01 14:24:40,990 [ERROR] feishu FinClaw call error: timed out
+2026-05-01 14:24:47,052 [WARNING] feishu [watchdog] No WS activity for 606s — forcing reconnect
+2026-05-01 14:24:47,054 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 14:34:47,057 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 14:34:47,059 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-01 14:44:47,063 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-01 14:44:47,067 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 11:07:34,435 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:07:34,436 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:07:34,436 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:07:34,438 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:07:56,061 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:07:56,659 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636610661607574756&access_key=96f17d1a15736917306d917cd9b4e3d7&service_id=33554678&ticket=70fb0153-4413-4067-afd9-52d97dd5f1c7 [conn_id=7636610661607574756]
+2026-05-06 11:08:30,147 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-05-06 11:08:32,277 [ERROR] feishu Cannot reach FinClaw at http://127.0.0.1:3001: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-06 11:08:39,821 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636610661607574756]
+2026-05-06 11:08:39,822 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636610661607574756&access_key=96f17d1a15736917306d917cd9b4e3d7&service_id=33554678&ticket=70fb0153-4413-4067-afd9-52d97dd5f1c7 [conn_id=7636610661607574756]
+2026-05-06 11:08:39,924 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 11:08:41,571 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636610912467635134&access_key=17dc3a3e0325b51c60ac6eb3d27e5668&service_id=33554678&ticket=b0276aa6-189d-4159-a2e3-1726feeb4470 [conn_id=7636610912467635134]
+2026-05-06 11:09:02,463 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:09:02,464 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:09:02,464 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:09:02,466 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:09:07,543 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:09:08,200 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636610974691364047&access_key=c33994d0529c713259e8d6c344563ddc&service_id=33554678&ticket=96f074dc-46d7-4a8c-87f8-aab5df57a867 [conn_id=7636610974691364047]
+2026-05-06 11:09:15,981 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-05-06 11:09:18,126 [ERROR] feishu Cannot reach FinClaw at http://127.0.0.1:3001: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-06 11:17:25,230 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:17:25,230 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:17:25,231 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:17:25,232 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:17:47,090 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:17:47,747 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636613261479464124&access_key=7239871656a3e02172bc3658ddeb9935&service_id=33554678&ticket=dcc4c115-42d9-40b1-b62b-563e387052af [conn_id=7636613261479464124]
+2026-05-06 11:17:56,176 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-05-06 11:17:58,289 [ERROR] feishu Cannot reach FinClaw at http://127.0.0.1:3001: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-06 11:21:15,366 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:21:15,367 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:21:15,367 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:21:15,369 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:21:20,405 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:21:20,830 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636614166974958798&access_key=f50d7f82f18e3d16c0a3e474614e6f78&service_id=33554678&ticket=e3caafe6-a2ac-425b-b9d8-b0923f87faf8 [conn_id=7636614166974958798]
+2026-05-06 11:21:37,284 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-05-06 11:21:39,410 [ERROR] feishu Cannot reach FinClaw at http://127.0.0.1:3001: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-05-06 11:25:12,992 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:25:12,993 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:25:12,993 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:25:12,994 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:25:21,903 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:25:22,400 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636615151078034621&access_key=0ba37f539c3af37b18137a081e934c04&service_id=33554678&ticket=e6a38af0-e0c7-45fd-90f0-89d3e23f9a7b [conn_id=7636615151078034621]
+2026-05-06 11:35:21,912 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 11:35:21,915 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 11:39:47,023 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636615151078034621]
+2026-05-06 11:39:47,029 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636615151078034621&access_key=0ba37f539c3af37b18137a081e934c04&service_id=33554678&ticket=e6a38af0-e0c7-45fd-90f0-89d3e23f9a7b [conn_id=7636615151078034621]
+2026-05-06 11:40:01,862 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 11:40:02,452 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636618966019280083&access_key=444ea327efc639255fbaeb10d69226c5&service_id=33554678&ticket=d50bd3d1-02ee-4987-83d2-03244fab57b9 [conn_id=7636618966019280083]
+2026-05-06 11:40:20,688 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 11:40:20,689 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 11:40:20,690 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 11:40:20,691 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 11:40:27,290 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 11:40:27,805 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636619087221574621&access_key=19e53e8831fa97c5b03ce2064c57fa2a&service_id=33554678&ticket=fcec1b50-b9be-41dd-86c5-888dddae6e76 [conn_id=7636619087221574621]
+2026-05-06 11:40:30,161 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 晚间研究
+2026-05-06 11:43:43,121 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-05-06 12:01:54,750 [WARNING] feishu [watchdog] No WS activity for 1285s — forcing reconnect
+2026-05-06 12:01:54,822 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 12:02:20,965 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636619087221574621]
+2026-05-06 12:02:20,968 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636619087221574621&access_key=19e53e8831fa97c5b03ce2064c57fa2a&service_id=33554678&ticket=fcec1b50-b9be-41dd-86c5-888dddae6e76 [conn_id=7636619087221574621]
+2026-05-06 12:02:31,377 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 12:02:32,117 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636624784352545728&access_key=9f6481e811852d9239c9fc668c843653&service_id=33554678&ticket=ec586f2e-5abc-419b-90c3-7fb164451fa5 [conn_id=7636624784352545728]
+2026-05-06 12:11:54,833 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 12:11:54,852 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 12:21:54,861 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 12:21:54,892 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 12:29:48,716 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 12:29:48,716 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 12:29:48,717 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 12:29:48,718 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 12:29:56,426 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 12:29:57,395 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636631837218098387&access_key=0a80ebc3abf9724c61e51917fced1106&service_id=33554678&ticket=6ff15bf8-c24a-4547-b578-91bdd585cf9d [conn_id=7636631837218098387]
+2026-05-06 12:39:56,433 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 12:39:56,435 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 12:49:56,440 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 12:49:56,444 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 13:32:00,966 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636631837218098387]
+2026-05-06 13:32:00,966 [WARNING] Lark ping failed, err: no close frame received or sent [conn_id=7636631837218098387]
+2026-05-06 13:32:00,967 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636631837218098387&access_key=0a80ebc3abf9724c61e51917fced1106&service_id=33554678&ticket=6ff15bf8-c24a-4547-b578-91bdd585cf9d [conn_id=7636631837218098387]
+2026-05-06 13:32:00,978 [WARNING] feishu [watchdog] No WS activity for 2525s — forcing reconnect
+2026-05-06 13:32:00,990 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 13:32:07,698 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 13:32:08,207 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636647861120093391&access_key=a0a2dcc2d44beface3e395b8c345cd1b&service_id=33554678&ticket=3beecd59-b125-44c0-9939-0821292150b5 [conn_id=7636647861120093391]
+2026-05-06 13:42:00,995 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 13:42:00,999 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 13:42:16,635 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 13:42:16,635 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 13:42:16,635 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 13:42:16,636 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 13:42:37,664 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 13:42:38,174 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636650575874526396&access_key=f0c17d5f45dc08248e940b732d35bf40&service_id=33554678&ticket=c4ca55ef-ae97-49ad-a8a0-17ebf1ff01d5 [conn_id=7636650575874526396]
+2026-05-06 13:52:37,672 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 13:52:37,674 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 14:32:00,084 [WARNING] feishu [watchdog] No WS activity for 2362s — forcing reconnect
+2026-05-06 14:32:00,087 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636650575874526396]
+2026-05-06 14:32:00,245 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636650575874526396&access_key=f0c17d5f45dc08248e940b732d35bf40&service_id=33554678&ticket=c4ca55ef-ae97-49ad-a8a0-17ebf1ff01d5 [conn_id=7636650575874526396]
+2026-05-06 14:32:00,289 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 14:32:13,038 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 14:32:13,576 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636663338118401210&access_key=3108321c33c9ef3632d9b0d50ea70dc5&service_id=33554678&ticket=1736b3a5-217a-4868-b364-236c31adc0bf [conn_id=7636663338118401210]
+2026-05-06 14:36:51,855 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 14:36:51,856 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 14:36:51,856 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 14:36:51,857 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 14:36:56,982 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 14:36:58,345 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636664585929067718&access_key=0e80f917c5f82c7b6824e1477f32e29e&service_id=33554678&ticket=85d97aa8-a3e3-4538-9133-9627465e0a7a [conn_id=7636664585929067718]
+2026-05-06 14:46:56,994 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 14:46:56,996 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 14:56:56,999 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 14:56:57,002 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 15:05:21,898 [INFO] feishu [scheduler] Firing 收盘复盘
+2026-05-06 15:06:57,005 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 15:06:57,010 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 15:15:06,892 [INFO] feishu [gateway] Suppressing trivial reply '' — skill delivered content via webhook
+2026-05-06 15:16:57,015 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 15:16:57,017 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 15:26:57,022 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 15:26:57,024 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 15:32:22,604 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 15:32:22,605 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 15:32:22,605 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 15:32:22,607 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 15:32:27,979 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 15:32:28,365 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636678872385309902&access_key=3dcb0b6c135148e2d4ee127d5dc35212&service_id=33554678&ticket=2120ac0d-8055-4844-83f0-93be34332644 [conn_id=7636678872385309902]
+2026-05-06 15:42:27,989 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 15:42:27,994 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 15:52:27,999 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 15:52:28,003 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:02:28,006 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 16:02:28,008 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:03:08,695 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 16:03:08,696 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 16:03:08,696 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 16:03:08,697 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 16:03:13,861 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 16:03:14,200 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636686764948098226&access_key=1abe8b9c79248f252289201ebd25ab74&service_id=33554678&ticket=988b45e9-b46b-4f45-b063-30b142d86883 [conn_id=7636686764948098226]
+2026-05-06 16:13:13,869 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 16:13:13,873 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:28:54,826 [WARNING] feishu [watchdog] No WS activity for 941s — forcing reconnect
+2026-05-06 16:28:54,837 [ERROR] Lark receive message loop exit, err: no close frame received or sent [conn_id=7636686764948098226]
+2026-05-06 16:28:54,941 [INFO] Lark disconnected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636686764948098226&access_key=1abe8b9c79248f252289201ebd25ab74&service_id=33554678&ticket=988b45e9-b46b-4f45-b063-30b142d86883 [conn_id=7636686764948098226]
+2026-05-06 16:28:54,948 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:29:02,534 [INFO] Lark trying to reconnect for the 1st time
+2026-05-06 16:29:02,869 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636693451144465627&access_key=c2eb67a1299dd5882c585e6a96eb4c8b&service_id=33554678&ticket=1f0b4f95-31da-45a3-bd30-84e48c27190b [conn_id=7636693451144465627]
+2026-05-06 16:38:54,953 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 16:38:54,955 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:48:54,958 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 16:48:54,961 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 16:51:11,734 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 16:51:11,735 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 16:51:11,735 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 16:51:11,736 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 16:51:16,982 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 16:51:17,655 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636699174952275169&access_key=362c0f203bea67f8e07655ec35f98835&service_id=33554678&ticket=56197f87-dcb7-4cde-97eb-165c8e3c8634 [conn_id=7636699174952275169]
+2026-05-06 17:01:16,989 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:01:16,992 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 17:11:16,996 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:11:17,000 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 17:14:58,530 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 17:14:58,531 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 17:14:58,531 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 17:14:58,532 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 17:15:03,617 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 17:15:03,981 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636705306966035648&access_key=e24d4452e6de1682e06b301ea39d3bbd&service_id=33554678&ticket=c525c1ce-5fef-467f-bc6a-ef79c643748a [conn_id=7636705306966035648]
+2026-05-06 17:25:03,627 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:25:03,628 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 17:35:03,633 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:35:03,635 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 17:45:03,639 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:45:03,642 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 17:55:03,646 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 17:55:03,649 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:05:03,652 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:05:03,657 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:15:03,660 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:15:03,665 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:25:03,668 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:25:03,672 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:35:03,676 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:35:03,678 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:36:20,276 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-06 18:36:20,277 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-06 18:36:20,277 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-06 18:36:20,278 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-06 18:36:39,254 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-06 18:36:39,902 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636726302431792311&access_key=1d66db36a066cc11aed3f80ca55e0a2e&service_id=33554678&ticket=47a3ff0f-fbf5-4fff-8c89-c82e8f14bce3 [conn_id=7636726302431792311]
+2026-05-06 18:46:39,264 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:46:39,269 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 18:56:39,273 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 18:56:39,277 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:06:39,280 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:06:39,283 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:16:39,288 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:16:39,293 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:26:39,296 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:26:39,300 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:36:39,305 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:36:39,309 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:41:20,385 [INFO] feishu [scheduler] Firing 研究台
+2026-05-06 19:46:39,313 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:46:39,317 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 19:56:39,322 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 19:56:39,326 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:06:39,330 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:06:39,333 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:16:39,336 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:16:39,341 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:26:39,344 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:26:39,348 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:36:39,351 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:36:39,356 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:46:39,361 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:46:39,367 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 20:56:39,370 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 20:56:39,374 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:00:20,505 [INFO] feishu [scheduler] Firing 晚间研报
+2026-05-06 21:06:39,379 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:06:39,381 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:16:39,384 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:16:39,386 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:26:39,389 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:26:39,391 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:36:39,394 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:36:39,400 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:46:39,403 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:46:39,408 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 21:56:39,411 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 21:56:39,415 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:06:39,419 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:06:39,423 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:16:39,426 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:16:39,430 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:26:39,435 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:26:39,439 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:36:39,444 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:36:39,448 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:46:39,452 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:46:39,457 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 22:56:39,459 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 22:56:39,462 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:06:39,466 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:06:39,470 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:16:39,473 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:16:39,478 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:26:39,481 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:26:39,485 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:36:39,488 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:36:39,493 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:46:39,497 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:46:39,499 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-06 23:56:39,502 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-06 23:56:39,504 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:06:39,508 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:06:39,513 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:16:39,516 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:16:39,520 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:26:39,525 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:26:39,529 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:36:39,534 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:36:39,537 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:46:39,541 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:46:39,543 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 00:56:39,547 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 00:56:39,551 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:06:39,554 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:06:39,559 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:16:39,562 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:16:39,564 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:26:39,567 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:26:39,572 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:36:39,576 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:36:39,580 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:46:39,584 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:46:39,586 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 01:56:39,590 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 01:56:39,595 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:06:39,598 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:06:39,603 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:16:39,607 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:16:39,612 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:26:39,616 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:26:39,621 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:36:39,624 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:36:39,627 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:46:39,631 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:46:39,635 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 02:56:39,640 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 02:56:39,644 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:06:39,648 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:06:39,652 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:16:39,656 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:16:39,658 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:26:39,663 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:26:39,667 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:36:39,671 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:36:39,675 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:46:39,680 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:46:39,683 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 03:56:39,691 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 03:56:39,695 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:06:39,703 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:06:39,706 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:16:39,714 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:16:39,716 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:26:39,723 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:26:39,729 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:36:39,735 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:36:39,739 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:46:39,747 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:46:39,752 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 04:56:39,758 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 04:56:39,762 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:06:39,768 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:06:39,771 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:16:39,777 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:16:39,779 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:26:39,787 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:26:39,791 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:36:39,798 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:36:39,802 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:46:39,809 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:46:39,813 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 05:56:39,821 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 05:56:39,826 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:06:39,832 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:06:39,837 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:16:39,841 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:16:39,843 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:26:39,851 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:26:39,856 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:36:39,863 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:36:39,866 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:46:39,872 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:46:39,877 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 06:56:39,884 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 06:56:39,890 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:06:39,897 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:06:39,902 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:16:39,909 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:16:39,911 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:26:39,918 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:26:39,922 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:36:39,929 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:36:39,934 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:46:39,941 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:46:39,944 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 07:56:39,949 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 07:56:39,952 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:06:39,959 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:06:39,964 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:16:39,971 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:16:39,975 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:26:39,982 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:26:39,986 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:36:39,992 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:36:39,995 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:46:40,001 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:46:40,005 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 08:56:40,011 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 08:56:40,014 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 09:04:40,409 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-07 09:04:40,410 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-07 09:04:40,410 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-07 09:04:40,412 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-07 09:04:59,211 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-07 09:04:59,921 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7636950115186117814&access_key=3739d3dec00c396b5c796b8ac48c0ee2&service_id=33554678&ticket=0b007e2e-79bb-46c7-81f9-f42a9707c04f [conn_id=7636950115186117814]
+2026-05-07 09:14:59,225 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 09:14:59,229 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 09:24:59,235 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 09:24:59,239 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 09:31:10,458 [INFO] feishu [scheduler] Firing 早间操作
+2026-05-07 09:34:59,243 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 09:34:59,247 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 09:37:19,766 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 hi
+2026-05-07 09:47:59,252 [WARNING] feishu [watchdog] No WS activity for 639s — forcing reconnect
+2026-05-07 09:47:59,253 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 09:57:59,257 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 09:57:59,259 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 10:07:59,262 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 10:07:59,263 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 10:17:59,269 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 10:17:59,272 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 10:27:03,072 [INFO] feishu Message [p2p] oc_cc14e0512918a2353c5d47dab3da8fe0: @_user_1 hi
+2026-05-07 10:37:59,284 [WARNING] feishu [watchdog] No WS activity for 656s — forcing reconnect
+2026-05-07 10:37:59,287 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 10:47:59,293 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 10:47:59,296 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 10:57:59,310 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 10:57:59,313 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:07:59,318 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:07:59,323 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:17:59,328 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:17:59,330 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:27:59,335 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:27:59,340 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:37:59,346 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:37:59,351 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:47:59,356 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:47:59,358 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 11:57:59,362 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 11:57:59,365 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:07:59,370 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:07:59,373 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:17:59,379 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:17:59,384 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:27:59,391 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:27:59,395 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:37:59,402 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:37:59,406 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:47:59,413 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:47:59,418 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 12:57:59,423 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 12:57:59,428 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:07:59,433 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:07:59,436 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:17:59,442 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:17:59,444 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:27:59,448 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:27:59,453 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:37:59,457 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:37:59,461 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:47:59,466 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:47:59,471 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 13:57:59,483 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 13:57:59,485 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:07:59,492 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:07:59,494 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:17:59,499 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:17:59,504 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:27:59,508 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:27:59,513 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:37:59,518 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:37:59,519 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:47:59,524 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:47:59,525 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 14:57:59,536 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 14:57:59,540 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:05:11,160 [INFO] feishu [scheduler] Firing 收盘复盘
+2026-05-07 15:07:59,545 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:07:59,559 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:17:59,564 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:17:59,570 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:27:59,582 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:27:59,586 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:37:59,591 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:37:59,596 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:47:59,601 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:47:59,606 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 15:57:59,613 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 15:57:59,618 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:07:59,622 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:07:59,627 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:17:59,633 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:17:59,635 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:27:59,641 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:27:59,642 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:37:59,650 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:37:59,656 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:47:59,663 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:47:59,665 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 16:57:59,673 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 16:57:59,676 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 17:07:59,682 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 17:07:59,687 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 17:17:59,694 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 17:17:59,697 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 17:27:59,702 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 17:27:59,708 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 17:37:59,714 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 17:37:59,719 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-07 17:47:59,723 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-07 17:47:59,725 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 09:26:13,255 [INFO] feishu FinClaw Feishu Gateway starting
+2026-05-08 09:26:13,256 [INFO] feishu FinClaw server: http://127.0.0.1:3001
+2026-05-08 09:26:13,256 [INFO] feishu App ID: cli_a9672204bb389bda
+2026-05-08 09:26:13,257 [INFO] feishu [scheduler] Started — weekday fires 09:31 / 15:05 / 20:00 / 21:00; Sunday fires 20:00 (skip review)
+2026-05-08 09:26:36,541 [INFO] feishu Connecting to Feishu WebSocket (app_id=cli_a9672204bb389bda)...
+2026-05-08 09:26:37,012 [INFO] Lark connected to wss://msg-frontier.feishu.cn/ws/v2?fpid=493&aid=552564&device_id=7637326766210960591&access_key=43fc66a15f8e48d7b1988b6eea649a63&service_id=33554678&ticket=eef5526b-3b9c-49cc-ad5a-7702c4b60714 [conn_id=7637326766210960591]
+2026-05-08 09:31:13,265 [INFO] feishu [scheduler] Firing 早间操作
+2026-05-08 09:36:36,549 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 09:36:36,559 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 09:46:36,571 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 09:46:36,586 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 09:56:36,596 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 09:56:36,612 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:06:36,623 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:06:36,637 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:16:36,641 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:16:36,645 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:26:36,649 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:26:36,651 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:36:36,656 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:36:36,658 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:46:36,664 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:46:36,669 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 10:56:36,673 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 10:56:36,678 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:06:36,683 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:06:36,688 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:16:36,693 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:16:36,697 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:26:36,702 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:26:36,704 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:36:36,710 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:36:36,716 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:46:36,720 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:46:36,726 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 11:56:36,730 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 11:56:36,735 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:06:36,742 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:06:36,745 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:16:36,750 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:16:36,756 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:26:36,761 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:26:36,765 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:36:36,771 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:36:36,775 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:46:36,779 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:46:36,782 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 12:56:36,785 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 12:56:36,787 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:06:36,791 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:06:36,796 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:16:36,799 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:16:36,804 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:26:36,810 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:26:36,815 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:36:36,819 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:36:36,822 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:46:36,826 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:46:36,830 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 13:56:36,835 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 13:56:36,838 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:06:36,842 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:06:36,845 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:16:36,848 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:16:36,851 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:26:36,855 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:26:36,857 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:36:36,862 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:36:36,868 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:46:36,873 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:46:36,876 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 14:56:36,880 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 14:56:36,882 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:05:14,062 [INFO] feishu [scheduler] Firing 收盘复盘
+2026-05-08 15:06:36,887 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:06:36,893 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:16:36,897 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:16:36,902 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:26:36,906 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:26:36,911 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:36:36,914 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:36:36,917 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:46:36,924 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:46:36,930 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 15:56:36,936 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 15:56:36,939 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:06:36,952 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:06:36,958 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:16:36,964 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:16:36,967 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:26:36,972 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:26:36,974 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:36:36,979 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:36:36,981 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:46:36,988 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:46:36,991 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 16:56:36,996 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 16:56:36,998 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 17:06:37,004 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 17:06:37,009 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 17:16:37,013 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 17:16:37,014 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 17:26:37,018 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 17:26:37,022 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 17:36:37,026 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 17:36:37,030 [ERROR] Lark connect failed, err: This event loop is already running
+2026-05-08 17:46:37,034 [WARNING] feishu [watchdog] No WS activity for 600s — forcing reconnect
+2026-05-08 17:46:37,038 [ERROR] Lark connect failed, err: This event loop is already running

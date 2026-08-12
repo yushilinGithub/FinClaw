@@ -1,0 +1,5 @@
+flask>=3.0.0
+lark-oapi>=1.3.0
+# xtquant is installed from MiniQMT's local Python directory, not pip
+# Scheduler uses urllib.request (stdlib) — no extra dependencies needed
+# If testing on non-Windows: pip install flask lark-oapi, run with --mock flag
